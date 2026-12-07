@@ -1,0 +1,14 @@
+[
+{"provider":"greenhouse","slug":"komodohealth","name":"Komodo Health"},
+{"provider":"greenhouse","slug":"stripe","name":"Stripe"},
+{"provider":"greenhouse","slug":"figma","name":"Figma"},
+{"provider":"greenhouse","slug":"webflow","name":"Webflow"},
+{"provider":"greenhouse","slug":"datadog","name":"Datadog"},
+{"provider":"greenhouse","slug":"robinhood","name":"Robinhood"},
+{"provider":"greenhouse","slug":"brex","name":"Brex"},
+{"provider":"greenhouse","slug":"ramp","name":"Ramp"},
+{"provider":"ashby","slug":"watershed","name":"Watershed"},
+{"provider":"ashby","slug":"onebrief","name":"Onebrief"},
+{"provider":"ashby","slug":"notion","name":"Notion"},
+{"provider":"lever","slug":"palantir","name":"Palantir"}
+]
