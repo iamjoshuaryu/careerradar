@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-11T12:40:12.461995+00:00",
+  "scannedAt": "2026-12-11T14:58:01.090283+00:00",
   "errors": [
     {
       "board": {
@@ -120,6 +120,14 @@
         "name": "Miaplaza"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "destinationknot",
+        "name": "Careers In Travel | Destination Planners"
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -1901,7 +1909,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "greenhouse:attn:8400553",
