@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-11T09:08:28.103080+00:00",
+  "scannedAt": "2026-12-11T10:54:51.461760+00:00",
   "errors": [
     {
       "board": {
@@ -120,14 +120,6 @@
         "name": "Miaplaza"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "stanleygroup",
-        "name": "Stanley Consultants"
-      },
-      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -1755,8 +1747,7 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "lever:stanleygroup:fa797ddd-157b-4405-ac45-f673b35e5183",
@@ -1770,8 +1761,7 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "lever:stanleygroup:08616566-62f5-40a7-b200-adbc68c204bc",
@@ -1785,8 +1775,7 @@
       "updated": null,
       "employment": "Early Career Talent",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "lever:stanleygroup:b377359d-cdc0-4e1f-b5e8-d7fff6de0eb8",
@@ -1800,8 +1789,7 @@
       "updated": null,
       "employment": "Early Career Talent",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "lever:stanleygroup:f1769847-dfb1-4822-9a97-ddbb630df018",
@@ -1815,8 +1803,7 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "lever:stanleygroup:f5c7a8e8-c834-48ee-a36e-5cdee718a093",
@@ -1830,8 +1817,7 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "lever:stanleygroup:307c8c02-357b-44a6-b1d1-3c129a5a3a38",
@@ -1845,8 +1831,7 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "lever:stanleygroup:334265ea-0d95-4457-931d-24cba61c6733",
@@ -1860,8 +1845,7 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "lever:stanleygroup:7438a827-3408-4ae5-8dd6-0742873e56f6",
@@ -1875,8 +1859,7 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "lever:stanleygroup:9417e337-1386-481d-96dd-7bb73bd119e9",
@@ -1890,8 +1873,7 @@
       "updated": null,
       "employment": "Early Career Talent",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "lever:stanleygroup:dcebe8dc-d1bc-4b56-9719-2dcd16184450",
@@ -1905,8 +1887,7 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "lever:destinationknot:cf4b70de-57d6-4b2b-8879-28384e41bae3",
