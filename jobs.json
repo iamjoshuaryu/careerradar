@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-14T03:54:51.860256+00:00",
+  "scannedAt": "2026-12-14T06:07:07.308765+00:00",
   "errors": [
     {
       "board": {
@@ -1734,6 +1734,20 @@
       "employment": "",
       "remote": false,
       "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+    },
+    {
+      "id": "lever:ispace-inc:830f5760-ce7e-4eaf-a344-abfe95472317",
+      "company": "ispace, inc.",
+      "title": "Manager, Electronics Design Group",
+      "location": "Tokyo, Japan",
+      "url": "https://jobs.lever.co/ispace-inc/830f5760-ce7e-4eaf-a344-abfe95472317",
+      "description": "The Manager, Electrical Design Group leads the development and delivery of in-house electronics for spacecraft missions. The manager serves as the primary Point of Contact to Spacecraft System Engineering, Mission Management Group, and other engineering groups, and is accountable for delivering electronics that satisfy applicable mission, system, and interface requirements.\nThis is a hands-on engineering management role with responsibility for technical quality, people, budget, resources, schedule, and delivery.\nYour success will be measured by:\nDelivering in-house electronics that meet mission and system requirements and agreed technical baselines.\nCompleting committed deliveries within managed budget, resources, and schedule.\nLeading the group successfully through major Gate Reviews such as CDR.\nBuilds a technically strong and accountable Electrical Design Group capable of supporting multiple spacecraft programs.\nJapanese follows English :\u00a0\n\u00a0\n\u8077\u52d9\u6982\u8981\n\u5b87\u5b99\u6a5f\u30df\u30c3\u30b7\u30e7\u30f3\u5411\u3051\u306e\u96fb\u5b50\u6a5f\u5668\u306e\u793e\u5185\u958b\u767a\u3092\u7d71\u62ec\u3057\u3001\u8a2d\u8a08\u304b\u3089\u7d0d\u54c1\u307e\u3067\u3092\u7ba1\u7406\u3057\u307e\u3059\u3002\n\u5b87\u5b99\u6a5f\u30b7\u30b9\u30c6\u30e0\u30a8\u30f3\u30b8\u30cb\u30a2\u30ea\u30f3\u30b0\u3001\u30df\u30c3\u30b7\u30e7\u30f3\u30de\u30cd\u30b8\u30e1\u30f3\u30c8\u90e8\u9580\u3001\u305d\u306e\u4ed6\u306e\u6280\u8853\u90e8\u9580\u3068\u306e\u4e3b\u8981\u306a\u7a93\u53e3\u3068\u3057\u3066\u3001\u30df\u30c3\u30b7\u30e7\u30f3\u30fb\u30b7\u30b9\u30c6\u30e0\u30fb\u30a4\u30f3\u30bf\u30fc\u30d5\u30a7\u30fc\u30b9\u8981\u4ef6\u3092\u6e80\u305f\u3059\u96fb\u5b50\u6a5f\u5668\u306e\u958b\u767a\u306b\u8cac\u4efb\u3092\u6301\u3061\u307e\u3059\u3002\n\u307e\u305f\u3001\u6280\u8853\u9762\u3060\u3051\u3067\u306a\u304f\u3001\u30c1\u30fc\u30e0\u306e\u30de\u30cd\u30b8\u30e1\u30f3\u30c8\u3001\u4e88\u7b97\u3001\u30ea\u30bd\u30fc\u30b9\u3001\u30b9\u30b1\u30b8\u30e5\u30fc\u30eb\u3001\u54c1\u8cea\u3001\u7d0d\u671f\u306e\u7ba1\u7406\u3082\u62c5\u5f53\u3057\u307e\u3059\u3002\n\u4e3b\u306a\u6210\u679c\u76ee\u6a19\n\u30df\u30c3\u30b7\u30e7\u30f3\u304a\u3088\u3073\u30b7\u30b9\u30c6\u30e0\u8981\u4ef6\u3092\u6e80\u305f\u3059\u96fb\u5b50\u6a5f\u5668\u3092\u958b\u767a\u30fb\u7d0d\u54c1\u3059\u308b\u3002\n\u4e88\u7b97\u3001\u30ea\u30bd\u30fc\u30b9\u3001\u30b9\u30b1\u30b8\u30e5\u30fc\u30eb\u3092\u9069\u5207\u306b\u7ba1\u7406\u3057\u3001\u8a08\u753b\u3069\u304a\u308a\u306b\u7d0d\u54c1\u3059\u308b\u3002\nCDR\uff08\u8a73\u7d30\u8a2d\u8a08\u5be9\u67fb\uff09\u306a\u3069\u306e\u4e3b\u8981\u306a\u8a2d\u8a08\u5be9\u67fb\u3092\u5186\u6ed1\u306b\u9032\u3081\u308b\u3002\n\u8907\u6570\u306e\u5b87\u5b99\u6a5f\u30d7\u30ed\u30b8\u30a7\u30af\u30c8\u306b\u5bfe\u5fdc\u3067\u304d\u308b\u3001\u6280\u8853\u529b\u3068\u8cac\u4efb\u611f\u306e\u3042\u308b\u96fb\u6c17\u8a2d\u8a08\u30c1\u30fc\u30e0\u3092\u69cb\u7bc9\u30fb\u80b2\u6210\u3059\u308b\u3002\n",
+      "source": "lever",
+      "posted": "2026-11-25T13:14:23.682000+00:00",
+      "updated": null,
+      "employment": "Full-time (Regular)",
+      "remote": false,
+      "firstSeen": "2026-12-14T06:07:07.308765+00:00"
     },
     {
       "id": "lever:pivotal:d1434d84-8a8a-43ec-91c4-18663f3fce99",
