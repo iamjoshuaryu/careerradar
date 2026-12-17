@@ -1,14 +1,6 @@
 {
-  "scannedAt": "2026-12-17T11:52:07.414229+00:00",
+  "scannedAt": "2026-12-17T13:07:39.551770+00:00",
   "errors": [
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "palantir",
-        "name": "Palantir"
-      },
-      "error": "The read operation timed out"
-    },
     {
       "board": {
         "provider": "ashby",
@@ -120,6 +112,14 @@
         "name": "Fram Energy"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "getwingapp",
+        "name": "Wing Assistant"
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -1308,7 +1308,7 @@
       "description": "&lt;p&gt;&lt;em&gt;Budapest&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;DEPT\u00ae is a Growth Invention company built to help the world\u2019s most ambitious brands grow faster. Operating at the intersection of technology and marketing, our 4,000+ specialists deliver growth invention services across Brand &amp;amp; Media, Experience, Commerce, CRM, and Technology &amp;amp; Data. We\u2019re 50|50 tech and marketing, partner-led, and first to move. Clients include Google, Lufthansa, Meta, eBay, and OpenAI. We have been certified B Corp and Climate Neutral since 2021.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;JOB PURPOSE&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We&#39;re looking for a versatile &lt;strong&gt;Mid/Senior Motion Designer&lt;/strong&gt; to join our Creative &amp;amp; Media team. You&#39;ll work closely with our Benelux &amp;amp; Nordics teams to create visual campaigns, digital content and visual identities for international clients.&lt;/p&gt;\n&lt;p&gt;You&#39;ll collaborate with creatives, strategists and art directors to bring ideas to life visually. From shaping a new brand identity or creative campaign to designing social ads, digital content and presentations.&lt;/p&gt;\n&lt;p&gt;We&#39;re looking for someone with a strong graphic design foundation, excellent typography skills and a sharp eye for visual hierarchy and details. Someone who can create from scratch, but is equally comfortable turning an existing creative direction or brand identity into consistently great work.&lt;/p&gt;\n&lt;p&gt;You have a strong interest in (generative) AI and actively experiment with the latest tools and developments. You know how to use AI to explore new creative possibilities, while maintaining a critical eye for the output. Above all, you understand that strong ideas, taste and art direction matter more than technical mastery of any individual tool.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;WHAT YOU\u2019LL DO:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Shape the visual and motion direction of projects from concept to delivery&lt;/li&gt;\n&lt;li&gt;Develop strong creative ideas rooted in narrative, pacing, and visual structure&lt;/li&gt;\n&lt;li&gt;Design and animate high quality motion work across campaigns and formats&lt;/li&gt;\n&lt;li&gt;Define look and feel, styleframes, and motion language for projects&lt;/li&gt;\n&lt;li&gt;Collaborate closely with designers, creatives, and other disciplines&lt;/li&gt;\n&lt;li&gt;Guide motion execution to keep work aligned with the original creative intent&lt;/li&gt;\n&lt;li&gt;Stay curious of new tools, references, and techniques across motion and visual design&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;WHAT YOU BRING:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Strong visual judgement and confidence contributing to concepts and creative direction. Art direction experience showing how you\u2019ve helped craft the visual story of your work&lt;/li&gt;\n&lt;li&gt;Experience as a motion designer with a clear art direction mindset&lt;/li&gt;\n&lt;li&gt;Solid After Effects skills with a good sense of timing, framing, and storytelling. Video editing in Premiere Pro or Davinci Resolve is a plus.&lt;/li&gt;\n&lt;li&gt;Experience creating styleframes, visual systems, and narrative driven motion&lt;/li&gt;\n&lt;li&gt;Curiosity around AI tools and interest in learning how they can support creative work&lt;/li&gt;\n&lt;li&gt;2 years of agency experience&lt;/li&gt;\n&lt;li&gt;Comfortable in a fast-paced environment and working within a multi-disciplinary team&lt;/li&gt;\n&lt;li&gt;A strong portfolio or showreel showing concept, craft, and high quality motion work&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;WE OFFER&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Private health insurance and access to a range of healthcare and preventive services.&lt;/li&gt;\n&lt;li&gt;Sports &amp;amp; cultural benefits to support your wellbeing and work-life balance.&lt;/li&gt;\n&lt;li&gt;Dog-friendly office&lt;/li&gt;\n&lt;li&gt;&amp;nbsp;Hybrid working policy&lt;/li&gt;\n&lt;li&gt;A reputation for doing good. DEPT\u00ae has been a Certified&lt;a href=&quot;https://www.deptagency.com/en-gb/insight/dept-is-a-certified-b-corporation/&quot;&gt; B Corp\u00ae since 2021&lt;/a&gt;.&lt;/li&gt;\n&lt;li&gt;Awesome clients. Whether big, small, local or global \u2014 at DEPT\u00ae you\u2019ll get the opportunity to work with all of them. And we celebrate all of our successes together!&lt;/li&gt;\n&lt;li&gt;The opportunity for possibility. We want to enable you to do what you do best and help you develop your skills further with training, development and certifications.&lt;/li&gt;\n&lt;li&gt;Global annual&lt;a href=&quot;https://www.deptagency.com/dept-cares-day-2023/&quot;&gt; DEPT\u00ae Cares Month&lt;/a&gt; in which employees come together and donate their skills to support local charities.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;WHO ARE WE?&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are a Growth Invention company built to help the world\u2019s most ambitious brands grow faster. Operating at the intersection of technology and marketing, we create what is next by pioneering ideas, acting fast, and moving further because standing still just is not in our DNA.&lt;/p&gt;\n&lt;p&gt;We are drawn to people who stay curious, move with intent, and never stop inventing. Our culture runs on three values: better together, relentlessly curious, and get sh*t done. It is how we work, how we grow, and how we make things that matter.&lt;/p&gt;\n&lt;p&gt;At DEPT\u00ae, you will find the freedom to explore, the space to collaborate, and the trust to make a real impact for our clients, for each other, and for the world we are helping to build.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;DIVERSITY, EQUITY &amp;amp; INCLUSION&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At DEPT\u00ae, we take pride in creating an inclusive workplace where everyone has an equal opportunity to thrive. We actively seek to recruit, develop, nurture, and retain talented individuals from diverse backgrounds, with varying skills and perspectives.&lt;/p&gt;\n&lt;p&gt;Not sure you meet all qualifications? Apply, and let us decide! Research shows that women and members of underrepresented groups tend not to apply for jobs when they think they may not meet every requirement, when in fact they do. We believe in giving everyone a fair chance to shine.&lt;/p&gt;\n&lt;p&gt;We also encourage you to reach out to us and discuss any reasonable adjustments we can make to support you throughout the recruitment process and your time with us.Want to know more about our dedication to diversity, equity, and inclusion? Check out our efforts&lt;a href=&quot;https://www.deptagency.com/the-good-company/&quot;&gt; here&lt;/a&gt;.&lt;/p&gt;",
       "source": "greenhouse",
       "posted": null,
-      "updated": "2026-12-09T10:01:22-05:00",
+      "updated": "2026-12-17T08:02:25-05:00",
       "employment": "",
       "remote": false,
       "firstSeen": "2026-12-07T04:08:41.480374+00:00"
@@ -1619,7 +1619,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:003574f3-1ae9-4855-9ed3-2943b97e8697",
@@ -1633,7 +1634,8 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:36af150d-ec2b-4bb4-90a6-054757ca9485",
@@ -1647,7 +1649,8 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:5cf0de3e-f73f-439c-a480-fe2ac9a61404",
@@ -1661,7 +1664,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:4b946388-3905-4644-9c13-ed358d7b1063",
@@ -1675,7 +1679,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:26f777f8-17eb-4737-8851-618c1c7e3666",
@@ -1689,7 +1694,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:a7aa01d4-41fd-41ea-ba34-9fa31e21ae55",
@@ -1703,7 +1709,8 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "greenhouse:krafton:8958222002",
