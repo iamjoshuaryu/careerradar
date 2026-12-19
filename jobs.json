@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-19T05:48:44.136036+00:00",
+  "scannedAt": "2026-12-19T07:03:26.551016+00:00",
   "errors": [
     {
       "board": {
@@ -254,6 +254,14 @@
         "provider": "lever",
         "slug": "airtasker",
         "name": "Airtasker"
+      },
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "greenhouse",
+        "slug": "teachablecareers",
+        "name": "Teachable"
       },
       "error": "HTTP Error 404: Not Found"
     },
