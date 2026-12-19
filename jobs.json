@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-19T10:45:16.301736+00:00",
+  "scannedAt": "2026-12-19T11:45:01.733365+00:00",
   "errors": [
     {
       "board": {
@@ -384,6 +384,14 @@
         "name": "Mutiny"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "thesalesfactory",
+        "name": "The Sales Factory"
+      },
+      "error": "HTTP Error 502: Bad Gateway"
     }
   ],
   "jobs": [
