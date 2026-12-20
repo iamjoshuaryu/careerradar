@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-20T05:48:09.826433+00:00",
+  "scannedAt": "2026-12-20T07:05:45.024789+00:00",
   "errors": [
     {
       "board": {
@@ -43,6 +43,14 @@
     },
     {
       "board": {
+        "provider": "lever",
+        "slug": "appzen",
+        "name": "AppZen, Inc."
+      },
+      "error": "The read operation timed out"
+    },
+    {
+      "board": {
         "provider": "ashby",
         "slug": "riseguide",
         "name": "RiseGuide"
@@ -56,6 +64,14 @@
         "name": "ConverseNow.ai"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "avua",
+        "name": "Avua UK Limited"
+      },
+      "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "board": {
