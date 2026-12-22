@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-22T11:55:17.098677+00:00",
+  "scannedAt": "2026-12-22T13:15:12.255284+00:00",
   "errors": [
     {
       "board": {
@@ -35,6 +35,14 @@
     },
     {
       "board": {
+        "provider": "lever",
+        "slug": "wadetrim",
+        "name": "Wade Trim"
+      },
+      "error": "The read operation timed out"
+    },
+    {
+      "board": {
         "provider": "greenhouse",
         "slug": "regie",
         "name": "regie"
@@ -59,11 +67,27 @@
     },
     {
       "board": {
+        "provider": "lever",
+        "slug": "avua",
+        "name": "Avua UK Limited"
+      },
+      "error": "The read operation timed out"
+    },
+    {
+      "board": {
         "provider": "greenhouse",
         "slug": "acrisureinnovation",
         "name": "Acrisure Innovation"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "onit",
+        "name": "Onit, Inc."
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -104,6 +128,14 @@
         "name": "DeepSky"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "megaport",
+        "name": "Megaport"
+      },
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "board": {
@@ -889,7 +921,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:wadetrim:dca9af8f-dd9f-4630-a9fa-b9cfbc779491",
@@ -903,7 +936,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:wadetrim:33b11a85-61ac-4c79-888e-9f06dd373d8c",
@@ -917,7 +951,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:wadetrim:51f7d42d-d228-4933-b710-029425a17260",
@@ -931,7 +966,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:wadetrim:aa208600-b958-4596-b9fc-0627bc08af3d",
@@ -945,7 +981,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:wadetrim:c2f34142-3db7-4881-a3bf-d833deed1da6",
@@ -959,7 +996,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:wadetrim:1be2690b-71dc-4df5-9861-2afa2da04c47",
@@ -973,7 +1011,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:wadetrim:6d01976b-03cf-47c0-8d3f-43c96c2e0d2e",
@@ -987,7 +1026,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:wadetrim:8c3dfc65-e263-4489-a2c2-f40eb3474a7a",
@@ -1001,7 +1041,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-09T15:55:11.956294+00:00"
+      "firstSeen": "2026-12-09T15:55:11.956294+00:00",
+      "stale": true
     },
     {
       "id": "lever:wadetrim:4d2734cb-f002-4874-a973-bc652cdc1ff6",
@@ -1015,7 +1056,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "ashby:snowflake:08614077-49b6-44a4-a659-3bda16b102d4",
