@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-23T13:15:22.958619+00:00",
+  "scannedAt": "2026-12-23T14:17:27.278704+00:00",
   "errors": [
     {
       "board": {
@@ -275,6 +275,14 @@
     },
     {
       "board": {
+        "provider": "lever",
+        "slug": "tiberius",
+        "name": "Tiberius Aerospace Inc."
+      },
+      "error": "The read operation timed out"
+    },
+    {
+      "board": {
         "provider": "greenhouse",
         "slug": "teachablecareers",
         "name": "Teachable"
@@ -312,6 +320,14 @@
         "name": "a16z crypto portfolio"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "stable-money1",
+        "name": "Stable Money"
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -2693,7 +2709,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "greenhouse:isaraerospace:4997386101",
