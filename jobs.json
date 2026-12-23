@@ -1,6 +1,14 @@
 {
-  "scannedAt": "2026-12-23T17:00:22.956374+00:00",
+  "scannedAt": "2026-12-23T17:55:50.677065+00:00",
   "errors": [
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "palantir",
+        "name": "Palantir"
+      },
+      "error": "The read operation timed out"
+    },
     {
       "board": {
         "provider": "ashby",
@@ -8,6 +16,14 @@
         "name": "Vinci4d"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "terawattinfrastructure",
+        "name": "Terawatt Infrastructure"
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -99,14 +115,6 @@
     },
     {
       "board": {
-        "provider": "lever",
-        "slug": "rise",
-        "name": "RISE"
-      },
-      "error": "The read operation timed out"
-    },
-    {
-      "board": {
         "provider": "ashby",
         "slug": "parashift",
         "name": "Parashift"
@@ -163,11 +171,27 @@
     },
     {
       "board": {
+        "provider": "lever",
+        "slug": "stanleygroup",
+        "name": "Stanley Consultants"
+      },
+      "error": "The read operation timed out"
+    },
+    {
+      "board": {
         "provider": "greenhouse",
         "slug": "lead",
         "name": "lead"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "charitywater",
+        "name": "charity: water"
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -184,6 +208,14 @@
         "name": "Alpine Internships"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "jobandtalent",
+        "name": "Job&Talent"
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -256,6 +288,14 @@
         "name": "Reprise"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "bigblue",
+        "name": "Bigblue"
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -1939,7 +1979,8 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:stanleygroup:b377359d-cdc0-4e1f-b5e8-d7fff6de0eb8",
@@ -1953,7 +1994,8 @@
       "updated": null,
       "employment": "Early Career Talent",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:stanleygroup:f1769847-dfb1-4822-9a97-ddbb630df018",
@@ -1967,7 +2009,8 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:stanleygroup:f5c7a8e8-c834-48ee-a36e-5cdee718a093",
@@ -1981,7 +2024,8 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:stanleygroup:307c8c02-357b-44a6-b1d1-3c129a5a3a38",
@@ -1995,7 +2039,8 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:stanleygroup:334265ea-0d95-4457-931d-24cba61c6733",
@@ -2009,7 +2054,8 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:stanleygroup:7438a827-3408-4ae5-8dd6-0742873e56f6",
@@ -2023,7 +2069,8 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:stanleygroup:9417e337-1386-481d-96dd-7bb73bd119e9",
@@ -2037,7 +2084,8 @@
       "updated": null,
       "employment": "Early Career Talent",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:stanleygroup:dcebe8dc-d1bc-4b56-9719-2dcd16184450",
@@ -2051,7 +2099,8 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
+      "stale": true
     },
     {
       "id": "lever:destinationknot:8552b710-5ed6-4d86-80ef-b61df9794094",
