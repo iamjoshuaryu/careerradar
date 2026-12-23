@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-23T14:17:27.278704+00:00",
+  "scannedAt": "2026-12-23T15:59:00.844231+00:00",
   "errors": [
     {
       "board": {
@@ -171,6 +171,14 @@
     },
     {
       "board": {
+        "provider": "lever",
+        "slug": "jobandtalent",
+        "name": "Job&Talent"
+      },
+      "error": "The read operation timed out"
+    },
+    {
+      "board": {
         "provider": "ashby",
         "slug": "anything",
         "name": "Anything"
@@ -251,6 +259,14 @@
     },
     {
       "board": {
+        "provider": "lever",
+        "slug": "serigraph",
+        "name": "Serigraph"
+      },
+      "error": "The read operation timed out"
+    },
+    {
+      "board": {
         "provider": "greenhouse",
         "slug": "loyal",
         "name": "loyal"
@@ -272,14 +288,6 @@
         "name": "Airtasker"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "tiberius",
-        "name": "Tiberius Aerospace Inc."
-      },
-      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -320,14 +328,6 @@
         "name": "a16z crypto portfolio"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "stable-money1",
-        "name": "Stable Money"
-      },
-      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -1760,6 +1760,20 @@
       "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
+      "id": "greenhouse:builtinintegrationsandbox:6305792004",
+      "company": "BuiltIn Integration Sandbox",
+      "title": "Graphic Designer (focused on marketing) - Job 62 12/23/2026, 8:58:03 AM",
+      "location": "USA",
+      "url": "https://job-boards.greenhouse.io/builtinintegrationsandbox/jobs/6305792004",
+      "description": "About Us:\nWe deliver the most advanced and flexible learning experience for certification, credentialing, test prep, continuing education, and training. Our cloud-based learning platform helps training organizations, associations and the extended enterprise deliver a highly engaging and effective learning experience for individuals looking to advance their careers. We incorporate the latest in learner-centered technology, including personalization, gamification, data science, usability and omni-channel delivery.\nWe\u2019re sitting in a pivotal time in the BenchPrep history. The number of learners on our cloud-based learning platform has reached nearly 11 million as of 2024.\nWe\u2019re committed to helping people learn better, and that starts with our own people.\nThis position is remote (along with all of our BenchPrep positions). BenchPrep is looking for a hardworking, ambitious Staff/Senior Accountant to support its growing operations. This position will report to the Controller.\nAbout the role:\nWithin the Accounting function at BenchPrep, you&#39;ll play a pivotal role in our finance team. Your focus will be on maintaining accurate financial records, preparing reports, analyzing data, and ensuring regulatory compliance. You&#39;ll contribute to budgeting, forecasting, audits, and process improvements, supporting our financial health and strategic decision-making. The ideal candidate has a strong background in accounting, financial analysis, and reporting, along with excellent analytical skills, attention to detail, and the ability to communicate financial information effectively across the organization. Proactivity, problem-solving abilities, and a commitment to continuous improvement are also essential.\nThe key components of the work you\u2019ll be doing in this role are:\nManage accounting function including account reconciliations, journal entries, AR, AP, and Billing\nAnalysis and review of company expenditures, confirming proper allocation of expenses to the various departments, and reporting to these departments as necessary\nReview transactions to ensure accounting treatment is in accordance with GAAP and company policies and procedures\nAnalyze billing transactions to ensure proper allocation of revenue recognition policies\nReview general ledger accounts and making all necessary journal entries including posting monthly, quarterly, and yearly accruals\nAssist in building financial statements including balance sheet, income statement, and changes in financial position, as well as budget variance analysis\nAssist in the design and preparation of budgets for review by management\nPrepare year-end schedules for the annual tax returns\nLook for ways to improve upon accounting processes and procedures\nSkills and experiences we value:\nBachelor\u2019s degree in accounting; CPA preferred\n3-5 years (Staff Accountant), or 5-8 (Sr Accountant) years in accounting or auditing; public accounting experience preferred\nTeam player with a positive attitude towards contributing and learning\nThorough knowledge and experience in the areas of financial statement preparation, GAAP, and revenue recognition\nStrong verbal/written communication skills\nExcellent analytical and problem solving skills\nAbility to work well independently and in a team environment\nSelf starter, quick learner, and ability to multitask on a regular basis\nDetail-oriented with excellent organizational skills and deadline driven\nCapacity to thrive in a fast-paced environment\nStrong sense of ownership on issues and following through to completion\nAdvanced proficiency with Microsoft Excel\nExperience working in accounting systems (NetSuite, Intacct, Quickbooks, etc.) strongly preferred\n**Note: We know that excellent candidates can have all sorts of backgrounds and experiences, so please don\u2019t hesitate to apply even if you don\u2019t meet 100% of the listed requirements. And check out our blog post to learn more about inclusion at BenchPrep in the Engineering team.&quot;\nLife at BenchPrep: \nWe work at BenchPrep because we\u2019re dedicated to the mission, and each day we have an opportunity to be challenged and learn. We work hard and have lots of fun. Culture is our lifeline at BenchPrep. We celebrate our people, both professionally and personally. We care about learning so much that we offer employees $1,200 annually to develop their skills so they can continue to operate everyday with new skills. It\u2019s no wonder we were selected in Inc\u2019s Best Workplaces of 2024 and Crain\u2019s 2020 Best Places to Work in Chicago lists.\nWe are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.\nWe are looking for high performing and motivated professionals who are excited about the chance to leverage technology to impact the lives of millions of learners.  Join us.\nAt BenchPrep, we pride ourselves on offering a great total rewards package to each employee, including medical and ancillary benefits, potential for yearly bonus, stipends for work-from-home expenses, flexible paid time off (our version of unlimited PTO), annual professional development stipend dollars, and of course, a competitive base salary. The salary range for this position is between $65,000-$85,000, and is set based on Chicago market data. Please note this refers to the amount BenchPrep is willing to pay at the time of this posting.\nFor information on how we collect and dispose of information, please view BenchPrep\u2019s privacy policy statement here.",
+      "source": "greenhouse",
+      "posted": null,
+      "updated": "2026-12-23T10:58:08-05:00",
+      "employment": "",
+      "remote": false,
+      "firstSeen": "2026-12-23T15:59:00.844231+00:00"
+    },
+    {
       "id": "greenhouse:emergentlabsinc:4503071009",
       "company": "Emergent Labs",
       "title": "Creative Lead",
@@ -2709,8 +2723,7 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "greenhouse:isaraerospace:4997386101",
