@@ -1,14 +1,6 @@
 {
-  "scannedAt": "2026-12-23T10:57:45.921544+00:00",
+  "scannedAt": "2026-12-23T11:54:08.378770+00:00",
   "errors": [
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "palantir",
-        "name": "Palantir"
-      },
-      "error": "HTTP Error 500: Internal Server Error"
-    },
     {
       "board": {
         "provider": "ashby",
