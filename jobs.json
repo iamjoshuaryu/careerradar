@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-22T23:48:19.309781+00:00",
+  "scannedAt": "2026-12-23T01:21:58.674207+00:00",
   "errors": [
     {
       "board": {
@@ -14,6 +14,14 @@
         "provider": "lever",
         "slug": "3pillarglobal",
         "name": "3Pillar"
+      },
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "greenhouse",
+        "slug": "fulcrumgt",
+        "name": "Fulcrum GT\u2014Startup Lab [2026]"
       },
       "error": "HTTP Error 404: Not Found"
     },
