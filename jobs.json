@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-24T15:00:26.090015+00:00",
+  "scannedAt": "2026-12-24T15:58:44.196817+00:00",
   "errors": [
     {
       "board": {
@@ -120,14 +120,6 @@
         "name": "Fram Energy"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "getwingapp",
-        "name": "Wing Assistant"
-      },
-      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -272,14 +264,6 @@
         "name": "loyal"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "threattec",
-        "name": "Threat Tec, LLC"
-      },
-      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -1250,20 +1234,6 @@
       "firstSeen": "2026-12-10T20:39:22.945147+00:00"
     },
     {
-      "id": "greenhouse:dept:8500635",
-      "company": "DEPT\u00ae",
-      "title": "Associate Director, Visual Design - Creative - US Remote",
-      "location": "NY, US, CA, US, IL, US - Remote",
-      "url": "https://job-boards.greenhouse.io/dept/jobs/8500635",
-      "description": "&lt;p&gt;&lt;strong&gt;WHAT YOU\u2019LL DO:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Lead and develop Visual Designers across multiple pods, providing mentorship, feedback, and opportunities for growth while fostering a collaborative and high-performing team culture.&lt;/li&gt;\n&lt;li&gt;Establish and uphold design standards, ensuring all work reflects a high level of craft, consistency, and attention to detail across campaigns, digital experiences, and marketing initiatives.&lt;/li&gt;\n&lt;li&gt;Partner closely with Creative Directors, Art Directors, Copywriters, Motion teams, Producers, and cross-functional stakeholders to translate creative vision into high-quality execution.&lt;/li&gt;\n&lt;li&gt;Conduct design reviews and provide clear, actionable feedback that elevates the quality, consistency, and effectiveness of work across the Visual Design discipline.&lt;/li&gt;\n&lt;li&gt;Oversee the adoption, maintenance, and continuous improvement of design systems, templates, asset libraries, and production frameworks that support scalable creative output.&lt;/li&gt;\n&lt;li&gt;Partner with production and project management teams to support staffing, capacity planning, prioritization, and successful delivery across multiple workstreams.&lt;/li&gt;\n&lt;li&gt;Identify opportunities to improve workflows, reduce inefficiencies, and strengthen collaboration across creative, production, and design teams.&lt;/li&gt;\n&lt;li&gt;Ensure accurate and consistent representation of product experiences, brand systems, and visual assets across all deliverables.&lt;/li&gt;\n&lt;li&gt;Support the implementation of AI-assisted design workflows, automation, and emerging technologies that improve efficiency and help teams scale creative production.&lt;/li&gt;\n&lt;li&gt;Build strong relationships with internal and client stakeholders, serving as a trusted design partner and advocate for quality, consistency, and operational excellence.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;WHAT YOU BRING:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;5+ years of experience in visual, digital, or marketing design, including experience leading design teams and scaling high-quality creative work across multiple workstreams.&lt;/li&gt;\n&lt;li&gt;Bachelor\u2019s Degree in Design, Visual Arts, or a related field, or equivalent professional experience.&lt;/li&gt;\n&lt;li&gt;Mastery of Figma (including components, variants, and auto layout) and familiarity with essential collaboration tools (e.g., Google Workspace, Slack, project management platforms).&lt;/li&gt;\n&lt;li&gt;Strong knowledge and experience in visual design, digital marketing, creative design systems, brand development, and scalable production workflows.&lt;/li&gt;\n&lt;li&gt;Experience developing and maintaining design systems, production frameworks, templates, and operational processes that support large-scale creative output.&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to lead teams, develop talent, provide actionable creative feedback, and improve creative operations while maintaining a high standard of craft.&lt;/li&gt;\n&lt;li&gt;Experience implementing AI-assisted design workflows, automation, and emerging creative technologies to improve efficiency, consistency, and scalability across design teams.&lt;/li&gt;\n&lt;li&gt;Curiosity around AI, creative technology, and evolving ways of working, with a desire to help teams responsibly adopt new tools and processes.&lt;/li&gt;\n&lt;li&gt;Excellent presentation and communication skills with the ability to clearly articulate design decisions to clients, stakeholders, and internal teams.&lt;/li&gt;\n&lt;li&gt;Highly detail-oriented, proactive, comfortable navigating ambiguity, and motivated by solving complex creative and operational challenges.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;br&gt;&lt;br&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;WHAT DO WE OFFER?&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Healthcare, Dental, and Vision coverage&lt;/li&gt;\n&lt;li&gt;401K plan, plus matching&lt;/li&gt;\n&lt;li&gt;PTO&lt;/li&gt;\n&lt;li&gt;Paid Company Holidays&lt;/li&gt;\n&lt;li&gt;Parental Leave&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;WE SUPPORT YOU BEING YOU:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;DEPT\u00ae is an equal opportunity employer (EOE). We believe our work is its best when our people feel safe and free to be themselves. We\u2019re committed to an inclusive and barrier-free recruitment and selection process and workplace, regardless of anyone\u2019s identity, background, beliefs, lifestyle or disabilities. So tell us about any accommodations you need. It\u2019s totally confidential and only used to make sure you feel fully supported at every step.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;DEPT\u00ae participates in E-Verify, meaning your Form I-9 information will be sent to the federal government to confirm you are authorized to work in the U.S.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We are a&lt;a href=&quot;https://www.deptagency.com/the-good-company/becoming-a-good-company/&quot;&gt; B Corp-certified&lt;/a&gt; company passionate about&lt;a href=&quot;https://www.deptagency.com/the-good-company/&quot;&gt; purpose-driven work&lt;/a&gt;. Our hope is that you can feel good about the contributions DEPT\u00ae is making to the world and we always have an open door for your ideas in making the world a better place.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;DEPT\u00ae is a Growth Invention company built to help the world\u2019s most ambitious brands grow faster. Operating at the intersection of technology and marketing, our 4,000+ specialists deliver growth invention across Brand &amp;amp; Media, Experience, Commerce, CRM, and Technology &amp;amp; Data. We\u2019re 50|50 tech and marketing, partner-led, and first to move. Clients include Google, Lufthansa, Coach, eBay, and OpenAI.&lt;/p&gt;\n&lt;p&gt;&lt;a href=&quot;http://www.deptagency.com&quot;&gt;Learn more about DEPT\u00ae&lt;/a&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;em&gt;DIVERSITY, EQUITY, &amp;amp; INCLUSION&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;At DEPT\u00ae, we take pride in creating an inclusive workplace where everyone has an equal opportunity to thrive. We actively seek to recruit, develop, nurture, and retain talented individuals from diverse backgrounds, with varying skills and perspectives.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Not sure you meet all qualifications? Apply, and let us decide! Research shows that women and members of underrepresented groups tend not to apply for jobs when they think they may not meet every requirement, when in fact they do. We believe in giving everyone a fair chance to shine.&amp;nbsp;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;We also encourage you&amp;nbsp; to reach out to us and discuss any reasonable adjustments we can make to support you throughout the recruitment process and your time with us.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Want to know more about our dedication to diversity, equity, and inclusion? Check out our efforts&lt;/em&gt;&lt;a href=&quot;https://www.deptagency.com/the-good-company/&quot;&gt;&lt;em&gt; &lt;/em&gt;&lt;em&gt;here&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;#LI-Remote&lt;/strong&gt;&lt;/p&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;This is remote role, however you must be located within 50 miles of New York, NY (tri-state area is ok) to be considered.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;New York, NY Salary Range&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$120,000&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$148,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;The anticipated salary range for this position is listed below. Salary is based on a range of factors that include relevant experience, expertise,&lt;strong&gt; physical location&lt;/strong&gt;, and organizational impact. This is based on a 40-hour workweek and leveling. Keep in mind, we\u2019re flexible.&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;US Remote Range&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$120,000&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$148,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;",
-      "source": "greenhouse",
-      "posted": null,
-      "updated": "2026-12-18T09:01:22-05:00",
-      "employment": "",
-      "remote": false,
-      "firstSeen": "2026-12-18T14:02:18.034182+00:00"
-    },
-    {
       "id": "greenhouse:dept:8500613",
       "company": "DEPT\u00ae",
       "title": "Associate Director, Visual Design - Creative - US Remote",
@@ -1273,6 +1243,20 @@
       "source": "greenhouse",
       "posted": null,
       "updated": "2026-12-18T13:42:53-05:00",
+      "employment": "",
+      "remote": false,
+      "firstSeen": "2026-12-18T14:02:18.034182+00:00"
+    },
+    {
+      "id": "greenhouse:dept:8500635",
+      "company": "DEPT\u00ae",
+      "title": "Associate Director, Visual Design - Creative - US Remote",
+      "location": "NY, US, CA, US, IL, US - Remote",
+      "url": "https://job-boards.greenhouse.io/dept/jobs/8500635",
+      "description": "&lt;p&gt;&lt;strong&gt;WHAT YOU\u2019LL DO:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Lead and develop Visual Designers across multiple pods, providing mentorship, feedback, and opportunities for growth while fostering a collaborative and high-performing team culture.&lt;/li&gt;\n&lt;li&gt;Establish and uphold design standards, ensuring all work reflects a high level of craft, consistency, and attention to detail across campaigns, digital experiences, and marketing initiatives.&lt;/li&gt;\n&lt;li&gt;Partner closely with Creative Directors, Art Directors, Copywriters, Motion teams, Producers, and cross-functional stakeholders to translate creative vision into high-quality execution.&lt;/li&gt;\n&lt;li&gt;Conduct design reviews and provide clear, actionable feedback that elevates the quality, consistency, and effectiveness of work across the Visual Design discipline.&lt;/li&gt;\n&lt;li&gt;Oversee the adoption, maintenance, and continuous improvement of design systems, templates, asset libraries, and production frameworks that support scalable creative output.&lt;/li&gt;\n&lt;li&gt;Partner with production and project management teams to support staffing, capacity planning, prioritization, and successful delivery across multiple workstreams.&lt;/li&gt;\n&lt;li&gt;Identify opportunities to improve workflows, reduce inefficiencies, and strengthen collaboration across creative, production, and design teams.&lt;/li&gt;\n&lt;li&gt;Ensure accurate and consistent representation of product experiences, brand systems, and visual assets across all deliverables.&lt;/li&gt;\n&lt;li&gt;Support the implementation of AI-assisted design workflows, automation, and emerging technologies that improve efficiency and help teams scale creative production.&lt;/li&gt;\n&lt;li&gt;Build strong relationships with internal and client stakeholders, serving as a trusted design partner and advocate for quality, consistency, and operational excellence.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;WHAT YOU BRING:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;5+ years of experience in visual, digital, or marketing design, including experience leading design teams and scaling high-quality creative work across multiple workstreams.&lt;/li&gt;\n&lt;li&gt;Bachelor\u2019s Degree in Design, Visual Arts, or a related field, or equivalent professional experience.&lt;/li&gt;\n&lt;li&gt;Mastery of Figma (including components, variants, and auto layout) and familiarity with essential collaboration tools (e.g., Google Workspace, Slack, project management platforms).&lt;/li&gt;\n&lt;li&gt;Strong knowledge and experience in visual design, digital marketing, creative design systems, brand development, and scalable production workflows.&lt;/li&gt;\n&lt;li&gt;Experience developing and maintaining design systems, production frameworks, templates, and operational processes that support large-scale creative output.&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to lead teams, develop talent, provide actionable creative feedback, and improve creative operations while maintaining a high standard of craft.&lt;/li&gt;\n&lt;li&gt;Experience implementing AI-assisted design workflows, automation, and emerging creative technologies to improve efficiency, consistency, and scalability across design teams.&lt;/li&gt;\n&lt;li&gt;Curiosity around AI, creative technology, and evolving ways of working, with a desire to help teams responsibly adopt new tools and processes.&lt;/li&gt;\n&lt;li&gt;Excellent presentation and communication skills with the ability to clearly articulate design decisions to clients, stakeholders, and internal teams.&lt;/li&gt;\n&lt;li&gt;Highly detail-oriented, proactive, comfortable navigating ambiguity, and motivated by solving complex creative and operational challenges.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;br&gt;&lt;br&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;WHAT DO WE OFFER?&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Healthcare, Dental, and Vision coverage&lt;/li&gt;\n&lt;li&gt;401K plan, plus matching&lt;/li&gt;\n&lt;li&gt;PTO&lt;/li&gt;\n&lt;li&gt;Paid Company Holidays&lt;/li&gt;\n&lt;li&gt;Parental Leave&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;WE SUPPORT YOU BEING YOU:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;DEPT\u00ae is an equal opportunity employer (EOE). We believe our work is its best when our people feel safe and free to be themselves. We\u2019re committed to an inclusive and barrier-free recruitment and selection process and workplace, regardless of anyone\u2019s identity, background, beliefs, lifestyle or disabilities. So tell us about any accommodations you need. It\u2019s totally confidential and only used to make sure you feel fully supported at every step.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;DEPT\u00ae participates in E-Verify, meaning your Form I-9 information will be sent to the federal government to confirm you are authorized to work in the U.S.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We are a&lt;a href=&quot;https://www.deptagency.com/the-good-company/becoming-a-good-company/&quot;&gt; B Corp-certified&lt;/a&gt; company passionate about&lt;a href=&quot;https://www.deptagency.com/the-good-company/&quot;&gt; purpose-driven work&lt;/a&gt;. Our hope is that you can feel good about the contributions DEPT\u00ae is making to the world and we always have an open door for your ideas in making the world a better place.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;DEPT\u00ae is a Growth Invention company built to help the world\u2019s most ambitious brands grow faster. Operating at the intersection of technology and marketing, our 4,000+ specialists deliver growth invention across Brand &amp;amp; Media, Experience, Commerce, CRM, and Technology &amp;amp; Data. We\u2019re 50|50 tech and marketing, partner-led, and first to move. Clients include Google, Lufthansa, Coach, eBay, and OpenAI.&lt;/p&gt;\n&lt;p&gt;&lt;a href=&quot;http://www.deptagency.com&quot;&gt;Learn more about DEPT\u00ae&lt;/a&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;em&gt;DIVERSITY, EQUITY, &amp;amp; INCLUSION&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;At DEPT\u00ae, we take pride in creating an inclusive workplace where everyone has an equal opportunity to thrive. We actively seek to recruit, develop, nurture, and retain talented individuals from diverse backgrounds, with varying skills and perspectives.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Not sure you meet all qualifications? Apply, and let us decide! Research shows that women and members of underrepresented groups tend not to apply for jobs when they think they may not meet every requirement, when in fact they do. We believe in giving everyone a fair chance to shine.&amp;nbsp;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;We also encourage you&amp;nbsp; to reach out to us and discuss any reasonable adjustments we can make to support you throughout the recruitment process and your time with us.&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;Want to know more about our dedication to diversity, equity, and inclusion? Check out our efforts&lt;/em&gt;&lt;a href=&quot;https://www.deptagency.com/the-good-company/&quot;&gt;&lt;em&gt; &lt;/em&gt;&lt;em&gt;here&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;#LI-Remote&lt;/strong&gt;&lt;/p&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;This is remote role, however you must be located within 50 miles of New York, NY (tri-state area is ok) to be considered.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;New York, NY Salary Range&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$120,000&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$148,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;The anticipated salary range for this position is listed below. Salary is based on a range of factors that include relevant experience, expertise,&lt;strong&gt; physical location&lt;/strong&gt;, and organizational impact. This is based on a 40-hour workweek and leveling. Keep in mind, we\u2019re flexible.&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;US Remote Range&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$120,000&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$148,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;",
+      "source": "greenhouse",
+      "posted": null,
+      "updated": "2026-12-18T09:01:22-05:00",
       "employment": "",
       "remote": false,
       "firstSeen": "2026-12-18T14:02:18.034182+00:00"
@@ -1807,8 +1791,7 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "lever:getwingapp:003574f3-1ae9-4855-9ed3-2943b97e8697",
@@ -1822,8 +1805,7 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "lever:getwingapp:36af150d-ec2b-4bb4-90a6-054757ca9485",
@@ -1837,8 +1819,7 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "lever:getwingapp:5cf0de3e-f73f-439c-a480-fe2ac9a61404",
@@ -1852,8 +1833,7 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "lever:getwingapp:4b946388-3905-4644-9c13-ed358d7b1063",
@@ -1867,8 +1847,7 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "lever:getwingapp:26f777f8-17eb-4737-8851-618c1c7e3666",
@@ -1882,8 +1861,7 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "lever:getwingapp:a7aa01d4-41fd-41ea-ba34-9fa31e21ae55",
@@ -1897,8 +1875,7 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-07T04:08:41.480374+00:00",
-      "stale": true
+      "firstSeen": "2026-12-07T04:08:41.480374+00:00"
     },
     {
       "id": "greenhouse:krafton:8958222002",
