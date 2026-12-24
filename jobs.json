@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-24T05:05:10.025048+00:00",
+  "scannedAt": "2026-12-24T06:00:01.228611+00:00",
   "errors": [
     {
       "board": {
@@ -48,6 +48,14 @@
         "name": "regie"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "whymonster",
+        "name": "Monster Tree Service"
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
