@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-24T09:02:25.995049+00:00",
+  "scannedAt": "2026-12-24T10:00:20.886420+00:00",
   "errors": [
     {
       "board": {
@@ -112,22 +112,6 @@
         "name": "DeepSky"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "megaport",
-        "name": "Megaport"
-      },
-      "error": "The read operation timed out"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "playco",
-        "name": "Playco"
-      },
-      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -275,27 +259,11 @@
     },
     {
       "board": {
-        "provider": "lever",
-        "slug": "sesame",
-        "name": "Sesame"
-      },
-      "error": "The read operation timed out"
-    },
-    {
-      "board": {
         "provider": "greenhouse",
         "slug": "loyal",
         "name": "loyal"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "honkforhelp",
-        "name": "HONK"
-      },
-      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -432,14 +400,6 @@
         "name": "Continue"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "anagramsecurity",
-        "name": "Anagram"
-      },
-      "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "board": {
