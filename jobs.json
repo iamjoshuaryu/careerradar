@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-25T11:51:26.573497+00:00",
+  "scannedAt": "2026-12-25T13:04:55.033571+00:00",
   "errors": [
     {
       "board": {
@@ -264,6 +264,14 @@
         "name": "loyal"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "honkforhelp",
+        "name": "HONK"
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
