@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-26T05:52:25.081238+00:00",
+  "scannedAt": "2026-12-26T07:12:45.879197+00:00",
   "errors": [
     {
       "board": {
@@ -160,6 +160,14 @@
         "name": "lead"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "getcircuit",
+        "name": "Circuit"
+      },
+      "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "board": {
