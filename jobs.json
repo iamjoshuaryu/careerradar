@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-26T02:57:27.505093+00:00",
+  "scannedAt": "2026-12-26T03:57:41.101992+00:00",
   "errors": [
     {
       "board": {
@@ -112,6 +112,14 @@
         "name": "DeepSky"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "megaport",
+        "name": "Megaport"
+      },
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "board": {
