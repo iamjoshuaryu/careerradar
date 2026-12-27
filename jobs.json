@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-27T18:56:20.738836+00:00",
+  "scannedAt": "2026-12-27T19:48:16.389036+00:00",
   "errors": [
     {
       "board": {
@@ -76,6 +76,14 @@
     {
       "board": {
         "provider": "lever",
+        "slug": "propelsoftware",
+        "name": "Propel Software Solutions"
+      },
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "board": {
+        "provider": "lever",
         "slug": "xtb",
         "name": "XTB Trial"
       },
@@ -112,6 +120,14 @@
         "name": "DeepSky"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "coolbet",
+        "name": "Coolbet"
+      },
+      "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "board": {
@@ -1705,7 +1721,8 @@
       "updated": null,
       "employment": "Contract",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:dynamiccatholic:4cde3ee1-3970-4aac-85f0-6ff40a69c45c",
