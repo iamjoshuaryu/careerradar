@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-28T15:59:33.209428+00:00",
+  "scannedAt": "2026-12-28T17:03:14.729459+00:00",
   "errors": [
     {
       "board": {
@@ -99,6 +99,14 @@
     },
     {
       "board": {
+        "provider": "lever",
+        "slug": "ttecdigital",
+        "name": "TTEC Digital"
+      },
+      "error": "The read operation timed out"
+    },
+    {
+      "board": {
         "provider": "ashby",
         "slug": "parashift",
         "name": "Parashift"
@@ -176,14 +184,6 @@
         "name": "Alpine Internships"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "arcteryx.com",
-        "name": "ARC'TERYX"
-      },
-      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -1547,7 +1547,8 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:ttecdigital:ca45999a-0ba7-447f-b3d5-c0fb80cdda87",
@@ -1561,7 +1562,8 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "greenhouse:holderconstruction:4182870009",
@@ -2065,8 +2067,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:arcteryx.com:d13eb8f4-c1a1-42a5-b27c-6326ac92a8a5",
@@ -2080,8 +2081,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:arcteryx.com:e19c8228-c1c7-46a4-becb-75ad9f5aa680",
@@ -2095,8 +2095,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:arcteryx.com:3228190f-9f7e-4183-b3fb-62ad2daca58d",
@@ -2110,8 +2109,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:arcteryx.com:d25437f0-7b7d-475e-80c8-c7df532e8afb",
@@ -2125,8 +2123,7 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:arcteryx.com:ffb1b908-f79e-4c58-904c-bd51840384ad",
@@ -2140,8 +2137,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:arcteryx.com:a4395b6b-7a41-4625-b696-fcdf358d81a7",
@@ -2155,8 +2151,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:arcteryx.com:8d24947e-0050-432b-8a3f-d515a252cbc0",
@@ -2170,8 +2165,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:arcteryx.com:e09f303c-b7c1-4adc-a7ec-7133f7c3e76d",
@@ -2185,8 +2179,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:arcteryx.com:b830f9e8-7668-40d8-9139-f65373190db3",
@@ -2200,8 +2193,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:arcteryx.com:4e054187-9941-4f03-b769-a0b49ce94efd",
@@ -2215,8 +2207,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:arcteryx.com:5e5cf8cc-e251-4b92-a91e-ec140dce1225",
@@ -2230,8 +2221,7 @@
       "updated": null,
       "employment": "Fixed Term (Full Time)",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:arcteryx.com:8f0c395e-4183-471d-a8fe-6c872730e839",
@@ -2245,8 +2235,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:convelio:6bd9c5d4-f395-464e-8ed3-0110a1d0a8d3",
@@ -2594,20 +2583,6 @@
       "source": "greenhouse",
       "posted": null,
       "updated": "2026-07-21T16:48:22-04:00",
-      "employment": "",
-      "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
-    },
-    {
-      "id": "greenhouse:pendo:8960621002",
-      "company": "Pendo",
-      "title": "Creative Director, Narrative",
-      "location": "Raleigh, NC / New York, NY / Remote ",
-      "url": "https://job-boards.greenhouse.io/pendo/jobs/8960621002",
-      "description": "&lt;h2&gt;The Team + The Role&lt;/h2&gt;\n&lt;p&gt;Pendo Creative Studio is a new team being built from the ground up as the brand enters its next chapter. Small and senior by design, the Studio builds systems that maintain creative quality at scale. Each team member develops and improves AI workflows for their craft and takes responsibility for the quality of the work before it ships. The globally distributed team works asynchronously, with a shared daily standup and critique window.&lt;/p&gt;\n&lt;p&gt;As Creative Director, Narrative, you will own Pendo&#39;s brand story, verbal identity, and the campaigns that bring them to life. You will turn complex briefs into compelling ideas and cohesive campaigns across web, product, sales, and events. You will build scalable narrative and voice systems that enable both people and AI agents to produce consistently high-quality work. Reporting to the Executive Creative Director, you will lead the Brand Copywriter and Social Media Manager and represent the Studio independently with senior stakeholders.&lt;/p&gt;\n&lt;p&gt;This is a role based in-office in Raleigh, NC or New York, NY three days per week, or Remote in the US (Eastern or Central time zones preferred).&lt;/p&gt;\n&lt;h3&gt;What this looks like day-to-day&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Brand narrative:&lt;/strong&gt; Own and evolve Pendo&#39;s company story, including how Pendo and its AI products relate. Adapt the narrative across formats, from keynotes to product pages, and drive its adoption across web, product, sales, and events.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Campaign concepts:&lt;/strong&gt; Develop the creative ideas behind major launches, Pendomonium, and ongoing brand initiatives. Own the campaign concept and narrative direction, partnering with designers on its visual expression.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Campaign leadership:&lt;/strong&gt; Own campaign briefs and creative quality from concept through launch. Partner with product marketing, demand generation, and events to deliver cohesive campaigns with clearly defined objectives and measures of success.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Voice system:&lt;/strong&gt; Build and maintain Pendo&#39;s verbal identity as a scalable system that both people and AI agents can apply. Develop voice principles, examples, failure cases, and machine-readable rules that maintain consistency at volume.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;AI-powered writing workflows:&lt;/strong&gt; Define which content is generated, edited, or written by hand. Build prompts, voice models, and quality checks that identify off-brand content before publication.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Team leadership:&lt;/strong&gt; Lead and develop the Brand Copywriter and Social Media Manager, positioning organic social as the ongoing expression of Pendo&#39;s voice and campaigns. Set editorial standards, help team members build AI tools for their craft, and support hiring as the Studio grows.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Product marketing partnership:&lt;/strong&gt; Partner with product marketing to ensure product messaging builds on Pendo&#39;s overarching brand narrative and voice. Own the accuracy and consistency of the shared, structured messaging source that supports both teams.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Executive partnership:&lt;/strong&gt; Act as a senior creative partner to the Executive Creative Director, maintaining shared standards and bringing complementary strengths. Present and defend creative work with senior executives, challenge ideas constructively, and commit to agreed directions. Participate in the daily standup and critique window.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;Who You Are&lt;/h2&gt;\n&lt;p&gt;Beyond the qualifications, we hire through a specific lens. These aren&#39;t buzzwords; they&#39;re the things we&#39;ll actually look for in how you talk about your work.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;You&#39;re a builder, not a maintainer.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;You&#39;re most energized when there isn&#39;t a clear path yet, and you get to define it. You don&#39;t wait for direction; you identify gaps, shape solutions, and drive them forward. At Pendo, great Creative Directors don&#39;t just follow instructions; they operate as strategic advisors, influencing decisions, guiding stakeholders, and elevating how we work.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;You&#39;re AI-curious - genuinely.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;You&#39;re not using AI tools occasionally. You&#39;re rewiring how you work around them. You&#39;re faster, sharper, and more prolific because of it, and you bring that energy to everything \u2014 how you approach your work, how you prep, how you communicate, how you think. We want someone who sees AI as a multiplier, not a shortcut.&lt;/p&gt;\n&lt;h3&gt;Must-haves&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;10+ years of experience in brand strategy, brand marketing, or creative leadership within an agency, an in-house team, or both.&lt;/li&gt;\n&lt;li&gt;A portfolio demonstrating campaigns delivered from concept through launch, with tangible creative work and results you can explain. Demonstrated ability to translate strategy into finished work.&lt;/li&gt;\n&lt;li&gt;Experience developing creative concepts for major launches or events.&lt;/li&gt;\n&lt;li&gt;Strong writing and editing skills, with the ability to distill complex briefs into clear, compelling, and memorable ideas.&lt;/li&gt;\n&lt;li&gt;Experience building scalable messaging architectures, voice guides, content models, or campaign frameworks that others can apply independently.&lt;/li&gt;\n&lt;li&gt;Active, hands-on experience using AI tools for creative concept development, variation, and quality control. Experience building AI assistants, prompt libraries, or automations, with the ability to articulate their benefits and limitations.&lt;/li&gt;\n&lt;li&gt;Experience leading writers, content professionals, or social media professionals.&lt;/li&gt;\n&lt;li&gt;Ability to define campaign objectives, establish success measures with marketing partners, and use results to inform future creative decisions.&lt;/li&gt;\n&lt;li&gt;Experience working with senior executives, navigating differing perspectives, raising difficult issues early, and committing to agreed decisions.&lt;/li&gt;\n&lt;li&gt;Ability to work independently within a remote, asynchronous team and participate in a shared daily standup and critique window at 9 a.m. Mountain Time / 11 a.m. Eastern Time, corresponding to the end of the UK workday.&lt;/li&gt;\n&lt;li&gt;Authorization to work in the United States without current or future sponsorship.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;Nice-to-haves&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience working within both an agency and an in-house brand team.&lt;/li&gt;\n&lt;li&gt;Experience at a B2B technology or SaaS company.&lt;/li&gt;\n&lt;li&gt;Experience hiring and growing a creative team.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;About Pendo&lt;/h2&gt;\n&lt;p&gt;Pendo was founded in 2013 by former product managers, who combined their heads and hearts to build something they wanted but never had as product managers: a simple way to understand and attack what truly drives product success. Our mission is to improve society&#39;s experience with software. Come join one of the fastest-growing startups, supported by best-in-class institutions like Battery Ventures, Salesforce Ventures, Spark Capital and Meritech.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Pendo Core Values:&lt;/strong&gt; Bias to Act, Hone Your Craft, The Team is Pendo, and Maniacal Focus.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location:&lt;/strong&gt; Pendo is a hybrid culture. In-office 3 days per week unless designated remote.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Compensation:&lt;/strong&gt; The expected salary range for this role to be performed in Raleigh, NC or remote in the US is $186,800 - $200,000.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Benefits:&lt;/strong&gt; Highly competitive, employer-heavy coverage (including $0 premium options), strong 401(k) match, equity, and flexible time off.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;EEOC:&lt;/strong&gt; We are an equal opportunity employer and believe having diverse teams where everyone brings their whole self to Pendo is key to our success. We welcome all people of different backgrounds, experiences, abilities and perspectives.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Accessibility:&lt;/strong&gt; Pendo is committed to working with, and providing access and reasonable accommodation to, applicants with mental and/or physical disabilities. If you think you may require an accommodation for any part of the recruitment process, please send a request to: accommodation@pendo.io. All requests for accommodations are treated discreetly and confidentially, as practical and permitted by law.&lt;/p&gt;",
-      "source": "greenhouse",
-      "posted": null,
-      "updated": "2026-12-21T15:30:36-05:00",
       "employment": "",
       "remote": false,
       "firstSeen": "2026-12-27T16:49:31.170760+00:00"
