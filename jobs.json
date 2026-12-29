@@ -1,14 +1,6 @@
 {
-  "scannedAt": "2026-12-29T02:02:17.960223+00:00",
+  "scannedAt": "2026-12-29T04:10:40.594169+00:00",
   "errors": [
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "Termius",
-        "name": "Termius"
-      },
-      "error": "The read operation timed out"
-    },
     {
       "board": {
         "provider": "ashby",
