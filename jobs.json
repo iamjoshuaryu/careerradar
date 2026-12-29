@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-29T11:01:36.736422+00:00",
+  "scannedAt": "2026-12-29T11:56:07.755729+00:00",
   "errors": [
     {
       "board": {
@@ -96,14 +96,6 @@
         "name": "Browserbase"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "ttecdigital",
-        "name": "TTEC Digital"
-      },
-      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -1533,8 +1525,7 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:ttecdigital:ca45999a-0ba7-447f-b3d5-c0fb80cdda87",
@@ -1548,8 +1539,7 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "greenhouse:holderconstruction:4182870009",
