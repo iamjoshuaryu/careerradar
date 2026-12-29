@@ -1,6 +1,14 @@
 {
-  "scannedAt": "2026-12-29T14:12:25.722250+00:00",
+  "scannedAt": "2026-12-29T15:00:06.752054+00:00",
   "errors": [
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "palantir",
+        "name": "Palantir"
+      },
+      "error": "The read operation timed out"
+    },
     {
       "board": {
         "provider": "ashby",
@@ -48,6 +56,14 @@
         "name": "regie"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "easyagile",
+        "name": "Easy Agile"
+      },
+      "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "board": {
@@ -115,19 +131,27 @@
     },
     {
       "board": {
+        "provider": "lever",
+        "slug": "curai",
+        "name": "Curai"
+      },
+      "error": "The read operation timed out"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "dynamiccatholic",
+        "name": "Dynamic Catholic"
+      },
+      "error": "The read operation timed out"
+    },
+    {
+      "board": {
         "provider": "ashby",
         "slug": "framenergy",
         "name": "Fram Energy"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "getwingapp",
-        "name": "Wing Assistant"
-      },
-      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -243,6 +267,14 @@
     },
     {
       "board": {
+        "provider": "lever",
+        "slug": "bolster",
+        "name": "Bolster Inc."
+      },
+      "error": "The read operation timed out"
+    },
+    {
+      "board": {
         "provider": "greenhouse",
         "slug": "support",
         "name": "support"
@@ -272,6 +304,14 @@
         "name": "loyal"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "solestial",
+        "name": "Solestial, Inc."
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -1709,7 +1749,8 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "greenhouse:emergentlabsinc:4503071009",
@@ -1751,8 +1792,7 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:getwingapp:003574f3-1ae9-4855-9ed3-2943b97e8697",
@@ -1766,8 +1806,7 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:getwingapp:36af150d-ec2b-4bb4-90a6-054757ca9485",
@@ -1781,8 +1820,7 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:getwingapp:5cf0de3e-f73f-439c-a480-fe2ac9a61404",
@@ -1796,8 +1834,7 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:getwingapp:4b946388-3905-4644-9c13-ed358d7b1063",
@@ -1811,8 +1848,7 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:getwingapp:26f777f8-17eb-4737-8851-618c1c7e3666",
@@ -1826,8 +1862,7 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:getwingapp:a7aa01d4-41fd-41ea-ba34-9fa31e21ae55",
@@ -1841,8 +1876,7 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "greenhouse:krafton:8470910002",
@@ -2606,7 +2640,7 @@
       "title": "Software Engineer, Electronic Design Automation (AI Task Creation)",
       "location": "Remote",
       "url": "https://jobs.ashbyhq.com/g2i/55b99f88-ebfd-4738-9dbb-d810f76c04ed",
-      "description": "Remote | Independent contractor | Competitive pay per accepted task\n\n\u00a0\n\nAbout the work\n\nG2i is looking for software engineers with real depth in electronic design automation. That includes EDA engineers and chip design tool developers. You'll build very hard, long-running coding tasks in your own field for a frontier AI research project, based on problems you know from experience. Your field knowledge is what makes these tasks hard enough to test a frontier model.\n\n\u00a0\n\nWhat you'll do\n\n - Design original coding tasks from your field\n\n - Build everything a task needs: a working reference solution, usually several thousand lines of code, plus the tests and grader that check an AI agent's attempt\n\n - Work through real build, test and refine cycles. A finished task takes an AI agent 4 to 8+ hours to run\n\n - Improve your tasks with feedback from reviewers and engineers\n\n\u00a0\n\nWho we're looking for\n\n - Hands-on experience in electronic design automation, in industry or research\n\n - You write code as part of that work\n\n - A master's or PhD in the field, published work, or proven industry experience. Current PhD students and candidates are welcome\n\n - Clear written English\n\n\u00a0\n\nNice to have\n\n - Experience working with AI coding agents\n\n - Experience building tasks or benchmarks for AI. If you have it, you may be able to skip training\n\n\u00a0\n\nHow it works\n\n 1. Apply with your resume.\n\n 2. If your application moves forward, we'll email you a short questionnaire about your expertise. It isn't a coding test.\n\n 3. Our engineering team reviews it.\n\n 4. If you pass, you'll complete an identity check and sign a contract.\n\n 5. You'll join a training group. New groups start on an ongoing basis. Training takes a few days for most people and up to a week for some. Reviewers and engineers help you throughout.\n\n 6. Training time is unpaid. It ends with your first real task, which is paid once it's accepted and moves you into paid project work.\n\n\u00a0\n\nPay is competitive and per accepted task, in US dollars, with no timesheets. The more tasks you get accepted, the more you earn. The work is fully remote and you set your own hours. We ask for at least 15 hours a week. Passing the questionnaire doesn't guarantee a project. Eligibility may vary depending on your location.",
+      "description": "Remote | Independent contractor | Competitive pay per accepted task\n\n\u00a0\n\nAbout the work\n\nG2i is looking for software engineers with real depth in electronic design automation. That includes EDA engineers and chip design tool developers. You'll build very hard, long-running coding tasks in your own field for a frontier AI research project, based on problems you know from experience. Your field knowledge is what makes these tasks hard enough to test a frontier model.\n\n\u00a0\n\nWhat you'll do\n\n - Design original coding tasks from your field\n\n - Build everything a task needs: a working reference solution, usually several thousand lines of code, plus the tests and grader that check an AI agent's attempt\n\n - Work through real build, test and refine cycles. A finished task takes an AI agent 4 to 8+ hours to run\n\n - Improve your tasks with feedback from reviewers and engineers\n\n\u00a0\n\nWho we're looking for\n\n - Hands-on experience in electronic design automation, in industry or research\n\n - You write code as part of that work\n\n - At least 3 years of full-time professional experience, or a PhD or published research in the field\n\n - A master's or PhD in the field, published work, or proven industry experience. Current PhD students and candidates are welcome\n\n - Clear written English\n\n\u00a0\n\nNice to have\n\n - Experience working with AI coding agents\n\n - Experience building tasks or benchmarks for AI. If you have it, you may be able to skip training\n\n\u00a0\n\nHow it works\n\n 1. Apply with your resume.\n\n 2. If your application moves forward, we'll email you a short questionnaire about your expertise. It isn't a coding test.\n\n 3. Our engineering team reviews it.\n\n 4. If you pass, you'll complete an identity check and sign a contract.\n\n 5. You'll join a training group. New groups start on an ongoing basis. Training takes a few days for most people and up to a week for some. Reviewers and engineers help you throughout.\n\n 6. Training time is unpaid. It ends with your first real task, which is paid once it's accepted and moves you into paid project work.\n\n\u00a0\n\nPay is competitive and per accepted task, in US dollars, with no timesheets. The more tasks you get accepted, the more you earn. The work is fully remote and you set your own hours. We ask for at least 15 hours a week. Passing the questionnaire doesn't guarantee a project. Eligibility may vary depending on your location.",
       "source": "ashby",
       "posted": "2026-12-23T21:55:41.482+00:00",
       "updated": null,
