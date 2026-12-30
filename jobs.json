@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-30T05:09:34.325157+00:00",
+  "scannedAt": "2026-12-30T06:02:24.393582+00:00",
   "errors": [
     {
       "board": {
@@ -123,6 +123,14 @@
     },
     {
       "board": {
+        "provider": "lever",
+        "slug": "getwingapp",
+        "name": "Wing Assistant"
+      },
+      "error": "The read operation timed out"
+    },
+    {
+      "board": {
         "provider": "ashby",
         "slug": "migaku",
         "name": "Migaku"
@@ -155,6 +163,14 @@
     },
     {
       "board": {
+        "provider": "lever",
+        "slug": "destinationknot",
+        "name": "Careers In Travel | Destination Planners"
+      },
+      "error": "The read operation timed out"
+    },
+    {
+      "board": {
         "provider": "greenhouse",
         "slug": "lead",
         "name": "lead"
@@ -176,6 +192,14 @@
         "name": "Alpine Internships"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "arcteryx.com",
+        "name": "ARC'TERYX"
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -1735,7 +1759,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:003574f3-1ae9-4855-9ed3-2943b97e8697",
@@ -1749,7 +1774,8 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:36af150d-ec2b-4bb4-90a6-054757ca9485",
@@ -1763,7 +1789,8 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:5cf0de3e-f73f-439c-a480-fe2ac9a61404",
@@ -1777,7 +1804,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:4b946388-3905-4644-9c13-ed358d7b1063",
@@ -1791,7 +1819,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:26f777f8-17eb-4737-8851-618c1c7e3666",
@@ -1805,7 +1834,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:a7aa01d4-41fd-41ea-ba34-9fa31e21ae55",
@@ -1819,7 +1849,8 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "greenhouse:krafton:8470910002",
@@ -2001,7 +2032,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "greenhouse:attn:8400553",
@@ -2029,7 +2061,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:d13eb8f4-c1a1-42a5-b27c-6326ac92a8a5",
@@ -2043,7 +2076,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:e19c8228-c1c7-46a4-becb-75ad9f5aa680",
@@ -2057,7 +2091,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:3228190f-9f7e-4183-b3fb-62ad2daca58d",
@@ -2071,7 +2106,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:d25437f0-7b7d-475e-80c8-c7df532e8afb",
@@ -2085,7 +2121,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:ffb1b908-f79e-4c58-904c-bd51840384ad",
@@ -2099,7 +2136,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:a4395b6b-7a41-4625-b696-fcdf358d81a7",
@@ -2113,7 +2151,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:8d24947e-0050-432b-8a3f-d515a252cbc0",
@@ -2127,7 +2166,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:e09f303c-b7c1-4adc-a7ec-7133f7c3e76d",
@@ -2141,7 +2181,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:b830f9e8-7668-40d8-9139-f65373190db3",
@@ -2155,7 +2196,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:4e054187-9941-4f03-b769-a0b49ce94efd",
@@ -2169,7 +2211,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:5e5cf8cc-e251-4b92-a91e-ec140dce1225",
@@ -2183,7 +2226,8 @@
       "updated": null,
       "employment": "Fixed Term (Full Time)",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:8f0c395e-4183-471d-a8fe-6c872730e839",
@@ -2197,7 +2241,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:convelio:6bd9c5d4-f395-464e-8ed3-0110a1d0a8d3",
