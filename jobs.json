@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-30T22:52:15.636597+00:00",
+  "scannedAt": "2026-12-30T23:48:05.362629+00:00",
   "errors": [
     {
       "board": {
@@ -40,14 +40,6 @@
         "name": "Newfront"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "wadetrim",
-        "name": "Wade Trim"
-      },
-      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -128,14 +120,6 @@
         "name": "Fram Energy"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "getwingapp",
-        "name": "Wing Assistant"
-      },
-      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -939,8 +923,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:dca9af8f-dd9f-4630-a9fa-b9cfbc779491",
@@ -954,8 +937,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:33b11a85-61ac-4c79-888e-9f06dd373d8c",
@@ -969,8 +951,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:51f7d42d-d228-4933-b710-029425a17260",
@@ -984,8 +965,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:aa208600-b958-4596-b9fc-0627bc08af3d",
@@ -999,8 +979,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:c2f34142-3db7-4881-a3bf-d833deed1da6",
@@ -1014,8 +993,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:1be2690b-71dc-4df5-9861-2afa2da04c47",
@@ -1029,8 +1007,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:6d01976b-03cf-47c0-8d3f-43c96c2e0d2e",
@@ -1044,8 +1021,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:8c3dfc65-e263-4489-a2c2-f40eb3474a7a",
@@ -1059,8 +1035,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:4d2734cb-f002-4874-a973-bc652cdc1ff6",
@@ -1074,8 +1049,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:3b509e7c-1650-4b9b-9b40-dde1ee90fbdd",
@@ -1089,8 +1063,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "ashby:snowflake:08614077-49b6-44a4-a659-3bda16b102d4",
@@ -1776,8 +1749,7 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:getwingapp:003574f3-1ae9-4855-9ed3-2943b97e8697",
@@ -1791,8 +1763,7 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:getwingapp:36af150d-ec2b-4bb4-90a6-054757ca9485",
@@ -1806,8 +1777,7 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:getwingapp:5cf0de3e-f73f-439c-a480-fe2ac9a61404",
@@ -1821,8 +1791,7 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:getwingapp:4b946388-3905-4644-9c13-ed358d7b1063",
@@ -1836,8 +1805,7 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:getwingapp:26f777f8-17eb-4737-8851-618c1c7e3666",
@@ -1851,8 +1819,7 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:getwingapp:a7aa01d4-41fd-41ea-ba34-9fa31e21ae55",
@@ -1866,8 +1833,7 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "greenhouse:krafton:8470910002",
@@ -2246,6 +2212,20 @@
       "employment": "Permanent Full-Time",
       "remote": false,
       "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+    },
+    {
+      "id": "lever:flowlife:262cddf4-c582-41ef-8e54-729532a52429",
+      "company": "Flow",
+      "title": "Regional Director, Design Management",
+      "location": "Miami, FL",
+      "url": "https://jobs.lever.co/flowlife/262cddf4-c582-41ef-8e54-729532a52429",
+      "description": "About the Company\n\u00a0\nAt Flow, we\u2019re reimagining what it means to live, work, and connect. More than just a real estate company, Flow is a brand, a technology platform, and an operations ecosystem spanning condominiums, hotels, multifamily residences, and office spaces. We\u2019re building a new kind of living experience: one that\u2019s flexible, connected, and designed to create genuine community and real value for the people who call Flow home.\n\u00a0\nOur mission is oneness:\u00a0 prioritizing our residents and their experiences, and fostering connection with ourselves, their neighbors, and the natural world. By putting people at the center of everything we do, we\u2019re creating vibrant, human-centered communities where life, work, creativity, and play all come together in one place.\n\n\nAbout the Role\u00a0\n\u00a0\nOur Regional Director of Design Management is the single point of accountability for design delivery across Flow's Miami fit-out and CapEx portfolio \u2014 owning every project from initiation through handover. This role leads our regional design organization, including Design Managers and BIM Designers, and governs all external Lead Designers, Architects of Record, and specialist consultants. Partnering closely with the Regional Director of Construction, our Interior Design Team, and the Brand Experience Design Studio, you'll ensure every Miami project comes in on brand, on budget, on schedule, and fully permit-ready\n",
+      "source": "lever",
+      "posted": "2026-12-30T23:43:45.078000+00:00",
+      "updated": null,
+      "employment": "Salaried, full-time",
+      "remote": false,
+      "firstSeen": "2026-12-30T23:48:05.362629+00:00"
     },
     {
       "id": "lever:flowlife:a420dae4-a700-4253-80a8-b1f7d08bc7f7",
