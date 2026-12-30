@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-30T20:55:08.201767+00:00",
+  "scannedAt": "2026-12-30T21:53:50.713865+00:00",
   "errors": [
     {
       "board": {
@@ -112,14 +112,6 @@
         "name": "DeepSky"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "dynamiccatholic",
-        "name": "Dynamic Catholic"
-      },
-      "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "board": {
@@ -1715,8 +1707,7 @@
       "updated": null,
       "employment": "Full-Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "greenhouse:emergentlabsinc:4503071009",
