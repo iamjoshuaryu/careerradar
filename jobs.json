@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-31T06:03:26.587424+00:00",
+  "scannedAt": "2026-12-31T07:27:50.535816+00:00",
   "errors": [
     {
       "board": {
@@ -128,14 +128,6 @@
         "name": "Fram Energy"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "ppgny",
-        "name": "Planned Parenthood of Greater New York"
-      },
-      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -432,14 +424,6 @@
         "name": "Continue"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "sitetracker",
-        "name": "Sitetracker"
-      },
-      "error": "The read operation timed out"
     },
     {
       "board": {
