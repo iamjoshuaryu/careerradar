@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-31T05:08:31.255017+00:00",
+  "scannedAt": "2026-12-31T06:03:26.587424+00:00",
   "errors": [
     {
       "board": {
@@ -46,6 +46,14 @@
         "provider": "greenhouse",
         "slug": "regie",
         "name": "regie"
+      },
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "greenhouse",
+        "slug": "finfare-financial",
+        "name": "Finfare Financial"
       },
       "error": "HTTP Error 404: Not Found"
     },
@@ -120,6 +128,14 @@
         "name": "Fram Energy"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "ppgny",
+        "name": "Planned Parenthood of Greater New York"
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -416,6 +432,14 @@
         "name": "Continue"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "sitetracker",
+        "name": "Sitetracker"
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
