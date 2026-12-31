@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-31T14:10:29.765646+00:00",
+  "scannedAt": "2026-12-31T15:01:54.322213+00:00",
   "errors": [
     {
       "board": {
@@ -163,11 +163,35 @@
     },
     {
       "board": {
+        "provider": "lever",
+        "slug": "destinationknot",
+        "name": "Careers In Travel | Destination Planners"
+      },
+      "error": "The read operation timed out"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "arsiem",
+        "name": "ARSIEM"
+      },
+      "error": "The read operation timed out"
+    },
+    {
+      "board": {
         "provider": "greenhouse",
         "slug": "lead",
         "name": "lead"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "charitywater",
+        "name": "charity: water"
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -184,6 +208,14 @@
         "name": "Alpine Internships"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "arcteryx.com",
+        "name": "ARC'TERYX"
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -280,6 +312,14 @@
         "name": "Kraken"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "hannaandersson",
+        "name": "Hanna Andersson"
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -1564,20 +1604,6 @@
       "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
-      "id": "greenhouse:holderconstruction:4182866009",
-      "company": "Holder Construction",
-      "title": "Design Coordinator",
-      "location": "Atlanta, GA",
-      "url": "https://job-boards.greenhouse.io/holderconstruction/jobs/4182866009",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;div id=&quot;comp-m4xa41va&quot; class=&quot;Z_l5lU ku3DBC zQ9jDz qvSjx3 Vq6kJx comp-m4xa41va wixui-rich-text&quot; data-testid=&quot;richTextElement&quot;&gt;\n&lt;p class=&quot;font_9 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(2, 102, 187);&quot;&gt;&lt;strong&gt;ABOUT US&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;/div&gt;\n&lt;div id=&quot;comp-m4xa5ckz&quot; class=&quot;Z_l5lU ku3DBC zQ9jDz qvSjx3 Vq6kJx comp-m4xa5ckz wixui-rich-text&quot; data-testid=&quot;richTextElement&quot;&gt;\n&lt;p data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;Holder Construction is a nationally recognized leader in the construction industry, consistently ranked among the top firms on ENR\u2019s Top 400 Contractors list. &lt;/span&gt;We are a performance-driven company that believes in rewarding excellence and investing in our people. Our structured career development program empowers associates to grow quickly into expanded roles and responsibilities based on merit. &lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;With operations throughout the United States, w&lt;/span&gt;e offer a highly competitive compensation and benefits package, including:&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Annual bonus program&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Paid time off&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Health, dental, vision, and life insurance&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;401(k)-retirement plan&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Night and swing shift differential pay for select roles&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are looking for a Design Coordinator to join our PDS team in our Atlanta, GA office. This is a full-time, in-person position.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Key Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Facilitate integration between design and construction teams to optimize project outcomes.&lt;/li&gt;\n&lt;li&gt;Manage and coordinate the design process for complex, large-scale commercial projects.&lt;/li&gt;\n&lt;li&gt;Review and interpret construction drawings and specifications across all CSI divisions.&lt;/li&gt;\n&lt;li&gt;Conduct cross-discipline drawing coordination and design quality reviews.&lt;/li&gt;\n&lt;li&gt;Assess design document status by phase (SD, DD, CD) and communicate expectations.&lt;/li&gt;\n&lt;li&gt;Identify, track, and address challenges during design and construction phases.&lt;/li&gt;\n&lt;li&gt;Contribute constructability and technical expertise to design evolution.&lt;/li&gt;\n&lt;li&gt;Understand risks and roles associated with various project delivery methods.&lt;/li&gt;\n&lt;li&gt;Interpret contract documents and agreements.&lt;/li&gt;\n&lt;li&gt;Coach and mentor junior associates.&lt;/li&gt;\n&lt;li&gt;Communicate effectively and manage time efficiently in a highly collaborative environment.&lt;/li&gt;\n&lt;li&gt;Work independently with minimal supervision.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Qualifications&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Required:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Bachelor\u2019s degree in architecture, engineering, construction management, or a related design/construction field.&lt;/li&gt;\n&lt;li&gt;Experience managing complex, large-scale commercial projects.&lt;/li&gt;\n&lt;li&gt;Ability to read and interpret construction drawings and specifications.&lt;/li&gt;\n&lt;li&gt;Strong communication and time management skills.&lt;/li&gt;\n&lt;li&gt;Ability to work collaboratively and independently.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Preferred:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Minimum of 5 years of experience in the A/E industry or related fields.&lt;/li&gt;\n&lt;li&gt;Active Architecture license.&lt;/li&gt;\n&lt;li&gt;Experience in aviation projects.&lt;/li&gt;\n&lt;li&gt;Familiarity with contract documents and project delivery methods.&lt;/li&gt;\n&lt;li&gt;Experience coaching and mentoring junior team members.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;#LI-DO1&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p class=&quot;font_8 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span class=&quot;wixui-rich-text__text&quot;&gt;Holder is committed to Equal Opportunity Employment (EOE).&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p class=&quot;font_8 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span class=&quot;wixGuard wixui-rich-text__text&quot;&gt;\u200b&lt;/span&gt;&lt;span class=&quot;wixui-rich-text__text&quot;&gt;Substance abuse testing and a background screening is a condition of employment and&amp;nbsp;Holder Construction does not sponsor applicants for immigration status or benefits.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;",
-      "source": "greenhouse",
-      "posted": null,
-      "updated": "2026-12-02T13:11:12-05:00",
-      "employment": "",
-      "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
-    },
-    {
       "id": "greenhouse:holderconstruction:4182868009",
       "company": "Holder Construction",
       "title": "Design Coordinator",
@@ -1606,6 +1632,20 @@
       "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
+      "id": "greenhouse:holderconstruction:4182866009",
+      "company": "Holder Construction",
+      "title": "Design Coordinator",
+      "location": "Atlanta, GA",
+      "url": "https://job-boards.greenhouse.io/holderconstruction/jobs/4182866009",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;div id=&quot;comp-m4xa41va&quot; class=&quot;Z_l5lU ku3DBC zQ9jDz qvSjx3 Vq6kJx comp-m4xa41va wixui-rich-text&quot; data-testid=&quot;richTextElement&quot;&gt;\n&lt;p class=&quot;font_9 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(2, 102, 187);&quot;&gt;&lt;strong&gt;ABOUT US&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;/div&gt;\n&lt;div id=&quot;comp-m4xa5ckz&quot; class=&quot;Z_l5lU ku3DBC zQ9jDz qvSjx3 Vq6kJx comp-m4xa5ckz wixui-rich-text&quot; data-testid=&quot;richTextElement&quot;&gt;\n&lt;p data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;Holder Construction is a nationally recognized leader in the construction industry, consistently ranked among the top firms on ENR\u2019s Top 400 Contractors list. &lt;/span&gt;We are a performance-driven company that believes in rewarding excellence and investing in our people. Our structured career development program empowers associates to grow quickly into expanded roles and responsibilities based on merit. &lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;With operations throughout the United States, w&lt;/span&gt;e offer a highly competitive compensation and benefits package, including:&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Annual bonus program&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Paid time off&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Health, dental, vision, and life insurance&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;401(k)-retirement plan&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Night and swing shift differential pay for select roles&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are looking for a Design Coordinator to join our PDS team in our Atlanta, GA office. This is a full-time, in-person position.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Key Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Facilitate integration between design and construction teams to optimize project outcomes.&lt;/li&gt;\n&lt;li&gt;Manage and coordinate the design process for complex, large-scale commercial projects.&lt;/li&gt;\n&lt;li&gt;Review and interpret construction drawings and specifications across all CSI divisions.&lt;/li&gt;\n&lt;li&gt;Conduct cross-discipline drawing coordination and design quality reviews.&lt;/li&gt;\n&lt;li&gt;Assess design document status by phase (SD, DD, CD) and communicate expectations.&lt;/li&gt;\n&lt;li&gt;Identify, track, and address challenges during design and construction phases.&lt;/li&gt;\n&lt;li&gt;Contribute constructability and technical expertise to design evolution.&lt;/li&gt;\n&lt;li&gt;Understand risks and roles associated with various project delivery methods.&lt;/li&gt;\n&lt;li&gt;Interpret contract documents and agreements.&lt;/li&gt;\n&lt;li&gt;Coach and mentor junior associates.&lt;/li&gt;\n&lt;li&gt;Communicate effectively and manage time efficiently in a highly collaborative environment.&lt;/li&gt;\n&lt;li&gt;Work independently with minimal supervision.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Qualifications&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Required:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Bachelor\u2019s degree in architecture, engineering, construction management, or a related design/construction field.&lt;/li&gt;\n&lt;li&gt;Experience managing complex, large-scale commercial projects.&lt;/li&gt;\n&lt;li&gt;Ability to read and interpret construction drawings and specifications.&lt;/li&gt;\n&lt;li&gt;Strong communication and time management skills.&lt;/li&gt;\n&lt;li&gt;Ability to work collaboratively and independently.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Preferred:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Minimum of 5 years of experience in the A/E industry or related fields.&lt;/li&gt;\n&lt;li&gt;Active Architecture license.&lt;/li&gt;\n&lt;li&gt;Experience in aviation projects.&lt;/li&gt;\n&lt;li&gt;Familiarity with contract documents and project delivery methods.&lt;/li&gt;\n&lt;li&gt;Experience coaching and mentoring junior team members.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;#LI-DO1&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p class=&quot;font_8 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span class=&quot;wixui-rich-text__text&quot;&gt;Holder is committed to Equal Opportunity Employment (EOE).&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p class=&quot;font_8 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span class=&quot;wixGuard wixui-rich-text__text&quot;&gt;\u200b&lt;/span&gt;&lt;span class=&quot;wixui-rich-text__text&quot;&gt;Substance abuse testing and a background screening is a condition of employment and&amp;nbsp;Holder Construction does not sponsor applicants for immigration status or benefits.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;",
+      "source": "greenhouse",
+      "posted": null,
+      "updated": "2026-12-02T13:11:12-05:00",
+      "employment": "",
+      "remote": false,
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+    },
+    {
       "id": "greenhouse:holderconstruction:4557083009",
       "company": "Holder Construction",
       "title": "Manager - Design Integration",
@@ -1620,26 +1660,12 @@
       "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
-      "id": "greenhouse:holderconstruction:4182874009",
+      "id": "greenhouse:holderconstruction:4182960009",
       "company": "Holder Construction",
       "title": "Senior Design Coordinator",
-      "location": "Dallas, TX",
-      "url": "https://job-boards.greenhouse.io/holderconstruction/jobs/4182874009",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;div id=&quot;comp-m4xa41va&quot; class=&quot;Z_l5lU ku3DBC zQ9jDz qvSjx3 Vq6kJx comp-m4xa41va wixui-rich-text&quot; data-testid=&quot;richTextElement&quot;&gt;\n&lt;p class=&quot;font_9 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(2, 102, 187);&quot;&gt;&lt;strong&gt;ABOUT US&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;/div&gt;\n&lt;div id=&quot;comp-m4xa5ckz&quot; class=&quot;Z_l5lU ku3DBC zQ9jDz qvSjx3 Vq6kJx comp-m4xa5ckz wixui-rich-text&quot; data-testid=&quot;richTextElement&quot;&gt;\n&lt;p data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;Holder Construction is a nationally recognized leader in the construction industry, consistently ranked among the top firms on ENR\u2019s Top 400 Contractors list. &lt;/span&gt;We are a performance-driven company that believes in rewarding excellence and investing in our people. Our structured career development program empowers associates to grow quickly into expanded roles and responsibilities based on merit. &lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;With operations throughout the United States, w&lt;/span&gt;e offer a highly competitive compensation and benefits package, including:&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Annual bonus program&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Paid time off&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Health, dental, vision, and life insurance&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;401(k)-retirement plan&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Night and swing shift differential pay for select roles&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are looking for a Senior Design Coordinator to join our PDS team in our Dallas, TX office. This is a full-time, in-person position.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Key Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Coordinate design processes for complex Mission Critical commercial projects.&lt;/li&gt;\n&lt;li&gt;Facilitate integration between design and construction teams.&lt;/li&gt;\n&lt;li&gt;Review and interpret construction drawings and specifications, especially MEP disciplines.&lt;/li&gt;\n&lt;li&gt;Conduct cross-discipline design quality reviews.&lt;/li&gt;\n&lt;li&gt;Assess design document status by phase and project needs.&lt;/li&gt;\n&lt;li&gt;Identify and address design and engineering challenges.&lt;/li&gt;\n&lt;li&gt;Collaborate with owners, designers, engineers, and subcontractors for issue resolution.&lt;/li&gt;\n&lt;li&gt;Manage deadlines, maintain files, and provide reporting.&lt;/li&gt;\n&lt;li&gt;Coach and mentor junior associates.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Qualifications&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Required:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Bachelor\u2019s degree in architecture, engineering, construction management, or a related field.&lt;/li&gt;\n&lt;li&gt;5\u20138+ years of experience in an architectural, engineering, or construction position.&lt;/li&gt;\n&lt;li&gt;Experience managing complex Mission Critical commercial projects.&lt;/li&gt;\n&lt;li&gt;Proficient in Microsoft Word, Excel, Outlook, and PowerPoint.&lt;/li&gt;\n&lt;li&gt;Excellent verbal and written communication skills.&lt;/li&gt;\n&lt;li&gt;Ability to read and interpret construction drawings and specifications.&lt;/li&gt;\n&lt;li&gt;Highly organized, detail-oriented, and able to manage multiple priorities.&lt;/li&gt;\n&lt;li&gt;Strong ethical standards and ability to have difficult conversations professionally.&lt;/li&gt;\n&lt;li&gt;Ability to work collaboratively and independently.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Preferred:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience in Data Center and Mission Critical facilities.&lt;/li&gt;\n&lt;li&gt;Experience with contract documents and various project delivery methods.&lt;/li&gt;\n&lt;li&gt;Experience coaching and mentoring junior team members.&lt;/li&gt;\n&lt;li&gt;Ability to innovate and adapt to new technology.&lt;/li&gt;\n&lt;li&gt;Open to additional responsibilities as the role and department evolve.&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p class=&quot;font_8 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span class=&quot;wixui-rich-text__text&quot;&gt;Holder is committed to Equal Opportunity Employment (EOE).&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p class=&quot;font_8 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span class=&quot;wixGuard wixui-rich-text__text&quot;&gt;\u200b&lt;/span&gt;&lt;span class=&quot;wixui-rich-text__text&quot;&gt;Substance abuse testing and a background screening is a condition of employment and&amp;nbsp;Holder Construction does not sponsor applicants for immigration status or benefits.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;",
-      "source": "greenhouse",
-      "posted": null,
-      "updated": "2026-12-02T13:11:12-05:00",
-      "employment": "",
-      "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
-    },
-    {
-      "id": "greenhouse:holderconstruction:4182876009",
-      "company": "Holder Construction",
-      "title": "Senior Design Coordinator",
-      "location": "Phoenix, AZ ",
-      "url": "https://job-boards.greenhouse.io/holderconstruction/jobs/4182876009",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;div id=&quot;comp-m4xa41va&quot; class=&quot;Z_l5lU ku3DBC zQ9jDz qvSjx3 Vq6kJx comp-m4xa41va wixui-rich-text&quot; data-testid=&quot;richTextElement&quot;&gt;\n&lt;p class=&quot;font_9 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(2, 102, 187);&quot;&gt;&lt;strong&gt;ABOUT US&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;/div&gt;\n&lt;div id=&quot;comp-m4xa5ckz&quot; class=&quot;Z_l5lU ku3DBC zQ9jDz qvSjx3 Vq6kJx comp-m4xa5ckz wixui-rich-text&quot; data-testid=&quot;richTextElement&quot;&gt;\n&lt;p data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;Holder Construction is a nationally recognized leader in the construction industry, consistently ranked among the top firms on ENR\u2019s Top 400 Contractors list. &lt;/span&gt;We are a performance-driven company that believes in rewarding excellence and investing in our people. Our structured career development program empowers associates to grow quickly into expanded roles and responsibilities based on merit. &lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;With operations throughout the United States, w&lt;/span&gt;e offer a highly competitive compensation and benefits package, including:&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Annual bonus program&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Paid time off&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Health, dental, vision, and life insurance&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;401(k)-retirement plan&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Night and swing shift differential pay for select roles&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are looking for a Senior Design Coordinator to join our PDS team on our project in Phoenix, AZ. This is a full-time, in-person position.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Key Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Coordinate design processes for complex Mission Critical commercial projects.&lt;/li&gt;\n&lt;li&gt;Facilitate integration between design and construction teams.&lt;/li&gt;\n&lt;li&gt;Review and interpret construction drawings and specifications, especially MEP disciplines.&lt;/li&gt;\n&lt;li&gt;Conduct cross-discipline design quality reviews.&lt;/li&gt;\n&lt;li&gt;Assess design document status by phase and project needs.&lt;/li&gt;\n&lt;li&gt;Identify and address design and engineering challenges.&lt;/li&gt;\n&lt;li&gt;Collaborate with owners, designers, engineers, and subcontractors for issue resolution.&lt;/li&gt;\n&lt;li&gt;Manage deadlines, maintain files, and provide reporting.&lt;/li&gt;\n&lt;li&gt;Coach and mentor junior associates.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Qualifications&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Required:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Bachelor\u2019s degree in architecture, engineering, construction management, or a related field.&lt;/li&gt;\n&lt;li&gt;5\u20138+ years of experience in an architectural, engineering, or construction position.&lt;/li&gt;\n&lt;li&gt;Experience managing complex Mission Critical commercial projects.&lt;/li&gt;\n&lt;li&gt;Proficient in Microsoft Word, Excel, Outlook, and PowerPoint.&lt;/li&gt;\n&lt;li&gt;Excellent verbal and written communication skills.&lt;/li&gt;\n&lt;li&gt;Ability to read and interpret construction drawings and specifications.&lt;/li&gt;\n&lt;li&gt;Highly organized, detail-oriented, and able to manage multiple priorities.&lt;/li&gt;\n&lt;li&gt;Strong ethical standards and ability to have difficult conversations professionally.&lt;/li&gt;\n&lt;li&gt;Ability to work collaboratively and independently.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Preferred:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience in Data Center and Mission Critical facilities.&lt;/li&gt;\n&lt;li&gt;Experience with contract documents and various project delivery methods.&lt;/li&gt;\n&lt;li&gt;Experience coaching and mentoring junior team members.&lt;/li&gt;\n&lt;li&gt;Ability to innovate and adapt to new technology.&lt;/li&gt;\n&lt;li&gt;Open to additional responsibilities as the role and department evolve.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p class=&quot;font_8 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span class=&quot;wixui-rich-text__text&quot;&gt;Holder is committed to Equal Opportunity Employment (EOE).&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p class=&quot;font_8 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span class=&quot;wixGuard wixui-rich-text__text&quot;&gt;\u200b&lt;/span&gt;&lt;span class=&quot;wixui-rich-text__text&quot;&gt;Substance abuse testing and a background screening is a condition of employment and&amp;nbsp;Holder Construction does not sponsor applicants for immigration status or benefits.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;",
+      "location": "Conesville, OH",
+      "url": "https://job-boards.greenhouse.io/holderconstruction/jobs/4182960009",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;div id=&quot;comp-m4xa41va&quot; class=&quot;Z_l5lU ku3DBC zQ9jDz qvSjx3 Vq6kJx comp-m4xa41va wixui-rich-text&quot; data-testid=&quot;richTextElement&quot;&gt;\n&lt;p class=&quot;font_9 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(2, 102, 187);&quot;&gt;&lt;strong&gt;ABOUT US&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;/div&gt;\n&lt;div id=&quot;comp-m4xa5ckz&quot; class=&quot;Z_l5lU ku3DBC zQ9jDz qvSjx3 Vq6kJx comp-m4xa5ckz wixui-rich-text&quot; data-testid=&quot;richTextElement&quot;&gt;\n&lt;p data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;Holder Construction is a nationally recognized leader in the construction industry, consistently ranked among the top firms on ENR\u2019s Top 400 Contractors list. &lt;/span&gt;We are a performance-driven company that believes in rewarding excellence and investing in our people. Our structured career development program empowers associates to grow quickly into expanded roles and responsibilities based on merit. &lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;With operations throughout the United States, w&lt;/span&gt;e offer a highly competitive compensation and benefits package, including:&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Annual bonus program&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Paid time off&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Health, dental, vision, and life insurance&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;401(k)-retirement plan&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Night and swing shift differential pay for select roles&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are looking for a Senior Design Coordinator to join our Design Integration team on our project in Conesville, OH. This is a full-time, in-person position.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Key Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Coordinate design processes for complex Mission Critical commercial projects.&lt;/li&gt;\n&lt;li&gt;Facilitate integration between design and construction teams.&lt;/li&gt;\n&lt;li&gt;Review and interpret construction drawings and specifications, especially MEP disciplines.&lt;/li&gt;\n&lt;li&gt;Conduct cross-discipline design quality reviews.&lt;/li&gt;\n&lt;li&gt;Assess design document status by phase and project needs.&lt;/li&gt;\n&lt;li&gt;Identify and address design and engineering challenges.&lt;/li&gt;\n&lt;li&gt;Collaborate with owners, designers, engineers, and subcontractors for issue resolution.&lt;/li&gt;\n&lt;li&gt;Manage deadlines, maintain files, and provide reporting.&lt;/li&gt;\n&lt;li&gt;Coach and mentor junior associates.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Qualifications&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Required:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Bachelor\u2019s degree in architecture, engineering, construction management, or a related field.&lt;/li&gt;\n&lt;li&gt;5\u20138+ years of experience in an architectural, engineering, or construction position.&lt;/li&gt;\n&lt;li&gt;Experience managing complex Mission Critical commercial projects.&lt;/li&gt;\n&lt;li&gt;Proficient in Microsoft Word, Excel, Outlook, and PowerPoint.&lt;/li&gt;\n&lt;li&gt;Excellent verbal and written communication skills.&lt;/li&gt;\n&lt;li&gt;Ability to read and interpret construction drawings and specifications.&lt;/li&gt;\n&lt;li&gt;Highly organized, detail-oriented, and able to manage multiple priorities.&lt;/li&gt;\n&lt;li&gt;Strong ethical standards and ability to have difficult conversations professionally.&lt;/li&gt;\n&lt;li&gt;Ability to work collaboratively and independently.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Preferred:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience in Data Center and Mission Critical facilities.&lt;/li&gt;\n&lt;li&gt;Experience with contract documents and various project delivery methods.&lt;/li&gt;\n&lt;li&gt;Experience coaching and mentoring junior team members.&lt;/li&gt;\n&lt;li&gt;Ability to innovate and adapt to new technology.&lt;/li&gt;\n&lt;li&gt;Open to additional responsibilities as the role and department evolve.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;#LI-DO1&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p class=&quot;font_8 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span class=&quot;wixui-rich-text__text&quot;&gt;Holder is committed to Equal Opportunity Employment (EOE).&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p class=&quot;font_8 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span class=&quot;wixGuard wixui-rich-text__text&quot;&gt;\u200b&lt;/span&gt;&lt;span class=&quot;wixui-rich-text__text&quot;&gt;Substance abuse testing and a background screening is a condition of employment and&amp;nbsp;Holder Construction does not sponsor applicants for immigration status or benefits.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;",
       "source": "greenhouse",
       "posted": null,
       "updated": "2026-12-02T13:11:12-05:00",
@@ -1662,6 +1688,20 @@
       "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
+      "id": "greenhouse:holderconstruction:4182876009",
+      "company": "Holder Construction",
+      "title": "Senior Design Coordinator",
+      "location": "Phoenix, AZ ",
+      "url": "https://job-boards.greenhouse.io/holderconstruction/jobs/4182876009",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;div id=&quot;comp-m4xa41va&quot; class=&quot;Z_l5lU ku3DBC zQ9jDz qvSjx3 Vq6kJx comp-m4xa41va wixui-rich-text&quot; data-testid=&quot;richTextElement&quot;&gt;\n&lt;p class=&quot;font_9 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(2, 102, 187);&quot;&gt;&lt;strong&gt;ABOUT US&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;/div&gt;\n&lt;div id=&quot;comp-m4xa5ckz&quot; class=&quot;Z_l5lU ku3DBC zQ9jDz qvSjx3 Vq6kJx comp-m4xa5ckz wixui-rich-text&quot; data-testid=&quot;richTextElement&quot;&gt;\n&lt;p data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;Holder Construction is a nationally recognized leader in the construction industry, consistently ranked among the top firms on ENR\u2019s Top 400 Contractors list. &lt;/span&gt;We are a performance-driven company that believes in rewarding excellence and investing in our people. Our structured career development program empowers associates to grow quickly into expanded roles and responsibilities based on merit. &lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;With operations throughout the United States, w&lt;/span&gt;e offer a highly competitive compensation and benefits package, including:&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Annual bonus program&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Paid time off&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Health, dental, vision, and life insurance&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;401(k)-retirement plan&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Night and swing shift differential pay for select roles&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are looking for a Senior Design Coordinator to join our PDS team on our project in Phoenix, AZ. This is a full-time, in-person position.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Key Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Coordinate design processes for complex Mission Critical commercial projects.&lt;/li&gt;\n&lt;li&gt;Facilitate integration between design and construction teams.&lt;/li&gt;\n&lt;li&gt;Review and interpret construction drawings and specifications, especially MEP disciplines.&lt;/li&gt;\n&lt;li&gt;Conduct cross-discipline design quality reviews.&lt;/li&gt;\n&lt;li&gt;Assess design document status by phase and project needs.&lt;/li&gt;\n&lt;li&gt;Identify and address design and engineering challenges.&lt;/li&gt;\n&lt;li&gt;Collaborate with owners, designers, engineers, and subcontractors for issue resolution.&lt;/li&gt;\n&lt;li&gt;Manage deadlines, maintain files, and provide reporting.&lt;/li&gt;\n&lt;li&gt;Coach and mentor junior associates.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Qualifications&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Required:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Bachelor\u2019s degree in architecture, engineering, construction management, or a related field.&lt;/li&gt;\n&lt;li&gt;5\u20138+ years of experience in an architectural, engineering, or construction position.&lt;/li&gt;\n&lt;li&gt;Experience managing complex Mission Critical commercial projects.&lt;/li&gt;\n&lt;li&gt;Proficient in Microsoft Word, Excel, Outlook, and PowerPoint.&lt;/li&gt;\n&lt;li&gt;Excellent verbal and written communication skills.&lt;/li&gt;\n&lt;li&gt;Ability to read and interpret construction drawings and specifications.&lt;/li&gt;\n&lt;li&gt;Highly organized, detail-oriented, and able to manage multiple priorities.&lt;/li&gt;\n&lt;li&gt;Strong ethical standards and ability to have difficult conversations professionally.&lt;/li&gt;\n&lt;li&gt;Ability to work collaboratively and independently.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Preferred:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience in Data Center and Mission Critical facilities.&lt;/li&gt;\n&lt;li&gt;Experience with contract documents and various project delivery methods.&lt;/li&gt;\n&lt;li&gt;Experience coaching and mentoring junior team members.&lt;/li&gt;\n&lt;li&gt;Ability to innovate and adapt to new technology.&lt;/li&gt;\n&lt;li&gt;Open to additional responsibilities as the role and department evolve.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p class=&quot;font_8 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span class=&quot;wixui-rich-text__text&quot;&gt;Holder is committed to Equal Opportunity Employment (EOE).&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p class=&quot;font_8 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span class=&quot;wixGuard wixui-rich-text__text&quot;&gt;\u200b&lt;/span&gt;&lt;span class=&quot;wixui-rich-text__text&quot;&gt;Substance abuse testing and a background screening is a condition of employment and&amp;nbsp;Holder Construction does not sponsor applicants for immigration status or benefits.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;",
+      "source": "greenhouse",
+      "posted": null,
+      "updated": "2026-12-02T13:11:12-05:00",
+      "employment": "",
+      "remote": false,
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+    },
+    {
       "id": "greenhouse:holderconstruction:4183322009",
       "company": "Holder Construction",
       "title": "Senior Design Coordinator",
@@ -1676,12 +1716,12 @@
       "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
-      "id": "greenhouse:holderconstruction:4182960009",
+      "id": "greenhouse:holderconstruction:4182874009",
       "company": "Holder Construction",
       "title": "Senior Design Coordinator",
-      "location": "Conesville, OH",
-      "url": "https://job-boards.greenhouse.io/holderconstruction/jobs/4182960009",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;div id=&quot;comp-m4xa41va&quot; class=&quot;Z_l5lU ku3DBC zQ9jDz qvSjx3 Vq6kJx comp-m4xa41va wixui-rich-text&quot; data-testid=&quot;richTextElement&quot;&gt;\n&lt;p class=&quot;font_9 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(2, 102, 187);&quot;&gt;&lt;strong&gt;ABOUT US&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;/div&gt;\n&lt;div id=&quot;comp-m4xa5ckz&quot; class=&quot;Z_l5lU ku3DBC zQ9jDz qvSjx3 Vq6kJx comp-m4xa5ckz wixui-rich-text&quot; data-testid=&quot;richTextElement&quot;&gt;\n&lt;p data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;Holder Construction is a nationally recognized leader in the construction industry, consistently ranked among the top firms on ENR\u2019s Top 400 Contractors list. &lt;/span&gt;We are a performance-driven company that believes in rewarding excellence and investing in our people. Our structured career development program empowers associates to grow quickly into expanded roles and responsibilities based on merit. &lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;With operations throughout the United States, w&lt;/span&gt;e offer a highly competitive compensation and benefits package, including:&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Annual bonus program&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Paid time off&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Health, dental, vision, and life insurance&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;401(k)-retirement plan&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Night and swing shift differential pay for select roles&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are looking for a Senior Design Coordinator to join our Design Integration team on our project in Conesville, OH. This is a full-time, in-person position.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Key Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Coordinate design processes for complex Mission Critical commercial projects.&lt;/li&gt;\n&lt;li&gt;Facilitate integration between design and construction teams.&lt;/li&gt;\n&lt;li&gt;Review and interpret construction drawings and specifications, especially MEP disciplines.&lt;/li&gt;\n&lt;li&gt;Conduct cross-discipline design quality reviews.&lt;/li&gt;\n&lt;li&gt;Assess design document status by phase and project needs.&lt;/li&gt;\n&lt;li&gt;Identify and address design and engineering challenges.&lt;/li&gt;\n&lt;li&gt;Collaborate with owners, designers, engineers, and subcontractors for issue resolution.&lt;/li&gt;\n&lt;li&gt;Manage deadlines, maintain files, and provide reporting.&lt;/li&gt;\n&lt;li&gt;Coach and mentor junior associates.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Qualifications&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Required:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Bachelor\u2019s degree in architecture, engineering, construction management, or a related field.&lt;/li&gt;\n&lt;li&gt;5\u20138+ years of experience in an architectural, engineering, or construction position.&lt;/li&gt;\n&lt;li&gt;Experience managing complex Mission Critical commercial projects.&lt;/li&gt;\n&lt;li&gt;Proficient in Microsoft Word, Excel, Outlook, and PowerPoint.&lt;/li&gt;\n&lt;li&gt;Excellent verbal and written communication skills.&lt;/li&gt;\n&lt;li&gt;Ability to read and interpret construction drawings and specifications.&lt;/li&gt;\n&lt;li&gt;Highly organized, detail-oriented, and able to manage multiple priorities.&lt;/li&gt;\n&lt;li&gt;Strong ethical standards and ability to have difficult conversations professionally.&lt;/li&gt;\n&lt;li&gt;Ability to work collaboratively and independently.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Preferred:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience in Data Center and Mission Critical facilities.&lt;/li&gt;\n&lt;li&gt;Experience with contract documents and various project delivery methods.&lt;/li&gt;\n&lt;li&gt;Experience coaching and mentoring junior team members.&lt;/li&gt;\n&lt;li&gt;Ability to innovate and adapt to new technology.&lt;/li&gt;\n&lt;li&gt;Open to additional responsibilities as the role and department evolve.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;#LI-DO1&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p class=&quot;font_8 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span class=&quot;wixui-rich-text__text&quot;&gt;Holder is committed to Equal Opportunity Employment (EOE).&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p class=&quot;font_8 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span class=&quot;wixGuard wixui-rich-text__text&quot;&gt;\u200b&lt;/span&gt;&lt;span class=&quot;wixui-rich-text__text&quot;&gt;Substance abuse testing and a background screening is a condition of employment and&amp;nbsp;Holder Construction does not sponsor applicants for immigration status or benefits.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;",
+      "location": "Dallas, TX",
+      "url": "https://job-boards.greenhouse.io/holderconstruction/jobs/4182874009",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;div id=&quot;comp-m4xa41va&quot; class=&quot;Z_l5lU ku3DBC zQ9jDz qvSjx3 Vq6kJx comp-m4xa41va wixui-rich-text&quot; data-testid=&quot;richTextElement&quot;&gt;\n&lt;p class=&quot;font_9 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(2, 102, 187);&quot;&gt;&lt;strong&gt;ABOUT US&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;/div&gt;\n&lt;div id=&quot;comp-m4xa5ckz&quot; class=&quot;Z_l5lU ku3DBC zQ9jDz qvSjx3 Vq6kJx comp-m4xa5ckz wixui-rich-text&quot; data-testid=&quot;richTextElement&quot;&gt;\n&lt;p data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;Holder Construction is a nationally recognized leader in the construction industry, consistently ranked among the top firms on ENR\u2019s Top 400 Contractors list. &lt;/span&gt;We are a performance-driven company that believes in rewarding excellence and investing in our people. Our structured career development program empowers associates to grow quickly into expanded roles and responsibilities based on merit. &lt;span data-olk-copy-source=&quot;MessageBody&quot;&gt;With operations throughout the United States, w&lt;/span&gt;e offer a highly competitive compensation and benefits package, including:&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Annual bonus program&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Paid time off&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Health, dental, vision, and life insurance&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;401(k)-retirement plan&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;color: rgb(0, 0, 0);&quot; data-start=&quot;118&quot; data-end=&quot;367&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Night and swing shift differential pay for select roles&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are looking for a Senior Design Coordinator to join our PDS team in our Dallas, TX office. This is a full-time, in-person position.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Key Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Coordinate design processes for complex Mission Critical commercial projects.&lt;/li&gt;\n&lt;li&gt;Facilitate integration between design and construction teams.&lt;/li&gt;\n&lt;li&gt;Review and interpret construction drawings and specifications, especially MEP disciplines.&lt;/li&gt;\n&lt;li&gt;Conduct cross-discipline design quality reviews.&lt;/li&gt;\n&lt;li&gt;Assess design document status by phase and project needs.&lt;/li&gt;\n&lt;li&gt;Identify and address design and engineering challenges.&lt;/li&gt;\n&lt;li&gt;Collaborate with owners, designers, engineers, and subcontractors for issue resolution.&lt;/li&gt;\n&lt;li&gt;Manage deadlines, maintain files, and provide reporting.&lt;/li&gt;\n&lt;li&gt;Coach and mentor junior associates.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Qualifications&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Required:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Bachelor\u2019s degree in architecture, engineering, construction management, or a related field.&lt;/li&gt;\n&lt;li&gt;5\u20138+ years of experience in an architectural, engineering, or construction position.&lt;/li&gt;\n&lt;li&gt;Experience managing complex Mission Critical commercial projects.&lt;/li&gt;\n&lt;li&gt;Proficient in Microsoft Word, Excel, Outlook, and PowerPoint.&lt;/li&gt;\n&lt;li&gt;Excellent verbal and written communication skills.&lt;/li&gt;\n&lt;li&gt;Ability to read and interpret construction drawings and specifications.&lt;/li&gt;\n&lt;li&gt;Highly organized, detail-oriented, and able to manage multiple priorities.&lt;/li&gt;\n&lt;li&gt;Strong ethical standards and ability to have difficult conversations professionally.&lt;/li&gt;\n&lt;li&gt;Ability to work collaboratively and independently.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Preferred:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience in Data Center and Mission Critical facilities.&lt;/li&gt;\n&lt;li&gt;Experience with contract documents and various project delivery methods.&lt;/li&gt;\n&lt;li&gt;Experience coaching and mentoring junior team members.&lt;/li&gt;\n&lt;li&gt;Ability to innovate and adapt to new technology.&lt;/li&gt;\n&lt;li&gt;Open to additional responsibilities as the role and department evolve.&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p class=&quot;font_8 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span class=&quot;wixui-rich-text__text&quot;&gt;Holder is committed to Equal Opportunity Employment (EOE).&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p class=&quot;font_8 wixui-rich-text__text&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span class=&quot;wixGuard wixui-rich-text__text&quot;&gt;\u200b&lt;/span&gt;&lt;span class=&quot;wixui-rich-text__text&quot;&gt;Substance abuse testing and a background screening is a condition of employment and&amp;nbsp;Holder Construction does not sponsor applicants for immigration status or benefits.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;",
       "source": "greenhouse",
       "posted": null,
       "updated": "2026-12-02T13:11:12-05:00",
@@ -2009,7 +2049,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "greenhouse:attn:8400553",
@@ -2037,7 +2078,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:d13eb8f4-c1a1-42a5-b27c-6326ac92a8a5",
@@ -2051,7 +2093,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:e19c8228-c1c7-46a4-becb-75ad9f5aa680",
@@ -2065,7 +2108,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:3228190f-9f7e-4183-b3fb-62ad2daca58d",
@@ -2079,7 +2123,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:d25437f0-7b7d-475e-80c8-c7df532e8afb",
@@ -2093,7 +2138,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:ffb1b908-f79e-4c58-904c-bd51840384ad",
@@ -2107,7 +2153,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:a4395b6b-7a41-4625-b696-fcdf358d81a7",
@@ -2121,7 +2168,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:8d24947e-0050-432b-8a3f-d515a252cbc0",
@@ -2135,7 +2183,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:e09f303c-b7c1-4adc-a7ec-7133f7c3e76d",
@@ -2149,7 +2198,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:b830f9e8-7668-40d8-9139-f65373190db3",
@@ -2163,7 +2213,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:4e054187-9941-4f03-b769-a0b49ce94efd",
@@ -2177,7 +2228,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:5e5cf8cc-e251-4b92-a91e-ec140dce1225",
@@ -2191,7 +2243,8 @@
       "updated": null,
       "employment": "Fixed Term (Full Time)",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:arcteryx.com:8f0c395e-4183-471d-a8fe-6c872730e839",
@@ -2205,7 +2258,8 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:convelio:6bd9c5d4-f395-464e-8ed3-0110a1d0a8d3",
