@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2027-01-02T13:00:08.627315+00:00",
+  "scannedAt": "2027-01-02T13:54:19.697647+00:00",
   "errors": [
     {
       "board": {
@@ -131,6 +131,14 @@
     },
     {
       "board": {
+        "provider": "lever",
+        "slug": "getwingapp",
+        "name": "Wing Assistant"
+      },
+      "error": "The read operation timed out"
+    },
+    {
+      "board": {
         "provider": "ashby",
         "slug": "migaku",
         "name": "Migaku"
@@ -243,14 +251,6 @@
     },
     {
       "board": {
-        "provider": "lever",
-        "slug": "sdhrconsulting",
-        "name": "San Diego Human Resources Consulting, Inc"
-      },
-      "error": "The read operation timed out"
-    },
-    {
-      "board": {
         "provider": "greenhouse",
         "slug": "zoomget",
         "name": "zoomget"
@@ -296,14 +296,6 @@
         "name": "Kraken"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "threattec",
-        "name": "Threat Tec, LLC"
-      },
-      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -448,14 +440,6 @@
         "name": "Continue"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "assist-world",
-        "name": "Assist World"
-      },
-      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -1789,7 +1773,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:003574f3-1ae9-4855-9ed3-2943b97e8697",
@@ -1803,7 +1788,8 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:36af150d-ec2b-4bb4-90a6-054757ca9485",
@@ -1817,7 +1803,8 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:5cf0de3e-f73f-439c-a480-fe2ac9a61404",
@@ -1831,7 +1818,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:4b946388-3905-4644-9c13-ed358d7b1063",
@@ -1845,7 +1833,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:26f777f8-17eb-4737-8851-618c1c7e3666",
@@ -1859,7 +1848,8 @@
       "updated": null,
       "employment": "",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:getwingapp:a7aa01d4-41fd-41ea-ba34-9fa31e21ae55",
@@ -1873,7 +1863,8 @@
       "updated": null,
       "employment": "Full Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "greenhouse:krafton:8470910002",
@@ -2951,8 +2942,7 @@
       "updated": null,
       "employment": "Virtual Assistant / Part - Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:foth:6a9bbc1d-9bb7-4443-ac8c-9b9e4976d3a5",
