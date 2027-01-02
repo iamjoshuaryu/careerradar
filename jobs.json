@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2027-01-01T23:45:47.203830+00:00",
+  "scannedAt": "2027-01-02T01:14:26.794889+00:00",
   "errors": [
     {
       "board": {
@@ -40,14 +40,6 @@
         "name": "Newfront"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "wadetrim",
-        "name": "Wade Trim"
-      },
-      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -288,14 +280,6 @@
         "name": "loyal"
       },
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "board": {
-        "provider": "lever",
-        "slug": "researchinnovations.com",
-        "name": "Research Innovations"
-      },
-      "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "board": {
@@ -955,8 +939,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:dca9af8f-dd9f-4630-a9fa-b9cfbc779491",
@@ -970,8 +953,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:33b11a85-61ac-4c79-888e-9f06dd373d8c",
@@ -985,8 +967,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:51f7d42d-d228-4933-b710-029425a17260",
@@ -1000,8 +981,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:aa208600-b958-4596-b9fc-0627bc08af3d",
@@ -1015,8 +995,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:c2f34142-3db7-4881-a3bf-d833deed1da6",
@@ -1030,8 +1009,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:1be2690b-71dc-4df5-9861-2afa2da04c47",
@@ -1045,8 +1023,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:6d01976b-03cf-47c0-8d3f-43c96c2e0d2e",
@@ -1060,8 +1037,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:8c3dfc65-e263-4489-a2c2-f40eb3474a7a",
@@ -1075,8 +1051,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:4d2734cb-f002-4874-a973-bc652cdc1ff6",
@@ -1090,8 +1065,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "lever:wadetrim:3b509e7c-1650-4b9b-9b40-dde1ee90fbdd",
@@ -1105,8 +1079,7 @@
       "updated": null,
       "employment": "Full-time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
-      "stale": true
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
     },
     {
       "id": "ashby:snowflake:08614077-49b6-44a4-a659-3bda16b102d4",
