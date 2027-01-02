@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2027-01-02T11:44:34.085705+00:00",
+  "scannedAt": "2027-01-02T13:00:08.627315+00:00",
   "errors": [
     {
       "board": {
@@ -243,6 +243,14 @@
     },
     {
       "board": {
+        "provider": "lever",
+        "slug": "sdhrconsulting",
+        "name": "San Diego Human Resources Consulting, Inc"
+      },
+      "error": "The read operation timed out"
+    },
+    {
+      "board": {
         "provider": "greenhouse",
         "slug": "zoomget",
         "name": "zoomget"
@@ -288,6 +296,14 @@
         "name": "Kraken"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "threattec",
+        "name": "Threat Tec, LLC"
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -432,6 +448,14 @@
         "name": "Continue"
       },
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "board": {
+        "provider": "lever",
+        "slug": "assist-world",
+        "name": "Assist World"
+      },
+      "error": "The read operation timed out"
     },
     {
       "board": {
@@ -2927,7 +2951,8 @@
       "updated": null,
       "employment": "Virtual Assistant / Part - Time",
       "remote": false,
-      "firstSeen": "2026-12-27T16:49:31.170760+00:00"
+      "firstSeen": "2026-12-27T16:49:31.170760+00:00",
+      "stale": true
     },
     {
       "id": "lever:foth:6a9bbc1d-9bb7-4443-ac8c-9b9e4976d3a5",
